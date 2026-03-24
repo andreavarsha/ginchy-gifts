@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rubis Bezel Ring — Lumière Jewels</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<style>
+@keyframes fadeUp { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+.detail-info > * { animation: fadeUp 0.5s ease both; }
+.detail-info > *:nth-child(1){animation-delay:0.05s}
+.detail-info > *:nth-child(2){animation-delay:0.1s}
+.detail-info > *:nth-child(3){animation-delay:0.15s}
+.detail-info > *:nth-child(4){animation-delay:0.2s}
+.detail-info > *:nth-child(5){animation-delay:0.25s}
+.detail-info > *:nth-child(6){animation-delay:0.3s}
+.detail-info > *:nth-child(7){animation-delay:0.35s}
+.detail-info > *:nth-child(8){animation-delay:0.4s}
+
+.related-section { padding: 4rem 3rem; border-top: 0.5px solid var(--border); }
+.related-section h2 { font-family: var(--font-display); font-size: 1.8rem; font-weight: 300; margin-bottom: 2rem; }
+.related-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+@media(max-width:900px){ .related-grid { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<div class="breadcrumb" style="margin-top:62px">
+  <a href="../index.html">Home</a> &nbsp;/&nbsp;
+  <a href="rings.html">Rings</a> &nbsp;/&nbsp;
+  <span>Rubis Bezel Ring</span>
+</div>
+
+<div class="detail-layout">
+
+  <div class="detail-gallery">
+    <img id="main-img"
+      src="https://www.samnsue.com/cdn/shop/files/beverly-marquise-ruby-rose-gold-1.jpg?v=1727031664&amp;width=2048"
+      alt="Rubis Bezel Ring">
+    <div class="gallery-thumbs">
+      <img class="gallery-thumb active"
+        src="https://www.samnsue.com/cdn/shop/files/beverly-marquise-ruby-rose-gold-1.jpg?v=1727031664&amp;width=2048"
+        onclick="switchGallery('https://www.samnsue.com/cdn/shop/files/beverly-marquise-ruby-rose-gold-1.jpg?v=1727031664&width=2048',this)"
+        alt="View 1">
+      <img class="gallery-thumb"
+        src="https://tse4.mm.bing.net/th/id/OIP.2kBjMbq7k7UJaQPFAsnadAHaHa?rs=1&amp;pid=ImgDetMain&amp;o=7&amp;rm=3"
+        onclick="switchGallery('https://tse4.mm.bing.net/th/id/OIP.2kBjMbq7k7UJaQPFAsnadAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3',this)"
+        alt="View 2">
+      <img class="gallery-thumb"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTPUurKJlhg8b2TqV_atvxr6GcxDGKFLxiNw&amp;s"
+        onclick="switchGallery('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTPUurKJlhg8b2TqV_atvxr6GcxDGKFLxiNw&s',this)"
+        alt="View 3">
+      <img class="gallery-thumb"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLq9IJ5-2yXQsRjbZ0jsB2tnpUOyOpwkb_XQ&amp;s"
+        onclick="switchGallery('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLq9IJ5-2yXQsRjbZ0jsB2tnpUOyOpwkb_XQ&s',this)"
+        alt="View 4">
+    </div>
+  </div>
+
+  <div class="detail-info">
+    <p class="detail-eyebrow">Rings · 14k Rose Gold</p>
+    <h1 class="detail-name">Rubis Bezel Ring</h1>
+    <p class="detail-price">$390</p>
+
+    <div class="detail-divider"></div>
+
+    <p class="detail-desc">
+      Pigeon-blood ruby in a smooth bezel setting on a slim rose gold band. The bezel protects the stone and gives a clean modern profile.
+    </p>
+
+    <div class="detail-specs">
+      <div class="spec-row"><span class="spec-label">Metal</span><span class="spec-val">14k Rose Gold</span></div>
+      <div class="spec-row"><span class="spec-label">Stone / detail</span><span class="spec-val">Ruby 0.9ct</span></div>
+      <div class="spec-row"><span class="spec-label">SKU</span><span class="spec-val">ring-009</span></div>
+      <div class="spec-row"><span class="spec-label">Delivery</span><span class="spec-val">3–5 business days, complimentary</span></div>
+    </div>
+
+    <p class="size-label">Ring size</p>
+    <div class="size-options">
+      <button class="size-btn" onclick="selectSize(this)">5</button>
+      <button class="size-btn" onclick="selectSize(this)">5.5</button>
+      <button class="size-btn sel" onclick="selectSize(this)">6</button>
+      <button class="size-btn" onclick="selectSize(this)">6.5</button>
+      <button class="size-btn" onclick="selectSize(this)">7</button>
+      <button class="size-btn" onclick="selectSize(this)">7.5</button>
+      <button class="size-btn" onclick="selectSize(this)">8</button>
+    </div>
+    <button class="btn-add" onclick="addToCart('Rubis Bezel Ring')">Add to Cart — $390</button>
+    <button class="btn-wishlist-full">Save to Wishlist ♡</button>
+
+    <div class="detail-assurance">
+      <div class="assurance-item">
+        <div class="assurance-icon">✦</div>
+        <div class="assurance-text">Free<br>shipping</div>
+      </div>
+      <div class="assurance-item">
+        <div class="assurance-icon">↩</div>
+        <div class="assurance-text">30-day<br>returns</div>
+      </div>
+      <div class="assurance-item">
+        <div class="assurance-icon">◈</div>
+        <div class="assurance-text">Lifetime<br>resize</div>
+      </div>
+      <div class="assurance-item">
+        <div class="assurance-icon">⬡</div>
+        <div class="assurance-text">GIA cert<br>on request</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<section class="related-section">
+  <h2>You may also love</h2>
+  <div class="related-grid">
+    <a class="product-card" href="product-ring-1.html">
+      <div class="prod-img">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.2kBjMbq7k7UJaQPFAsnadAHaHa?rs=1&amp;pid=ImgDetMain&amp;o=7&amp;rm=3" alt="Soleil Solitaire Ring" loading="lazy">
+      </div>
+      <p class="prod-meta">Ring · 18k Yellow Gold</p>
+      <p class="prod-name">Soleil Solitaire Ring</p>
+      <p class="prod-price"><strong>$340</strong></p>
+    </a>
+    <a class="product-card" href="product-ring-2.html">
+      <div class="prod-img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTPUurKJlhg8b2TqV_atvxr6GcxDGKFLxiNw&amp;s" alt="Pétale Stacking Set" loading="lazy">
+      </div>
+      <p class="prod-meta">Ring · 14k Rose Gold</p>
+      <p class="prod-name">Pétale Stacking Set</p>
+      <p class="prod-price"><strong>$124</strong></p>
+    </a>
+    <a class="product-card" href="product-ring-3.html">
+      <div class="prod-img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLq9IJ5-2yXQsRjbZ0jsB2tnpUOyOpwkb_XQ&amp;s" alt="Lumière Pavé Band" loading="lazy">
+      </div>
+      <p class="prod-meta">Ring · 18k White Gold</p>
+      <p class="prod-name">Lumière Pavé Band</p>
+      <p class="prod-price"><strong>$210</strong></p>
+    </a>
+    <a class="product-card" href="product-ring-4.html">
+      <div class="prod-img">
+        <img src="https://afjewelers.com/cdn/shop/files/a_furst-party-cocktail-ring-blue-sapphire-diamonds-18k-white-gold-A1520B41_81e82750-ed6d-459c-9028-ace1423bbcf9_250x.jpg?v=1745103373" alt="Saphir Cocktail Ring" loading="lazy">
+      </div>
+      <p class="prod-meta">Ring · 18k Yellow Gold</p>
+      <p class="prod-name">Saphir Cocktail Ring</p>
+      <p class="prod-price"><strong>$580</strong></p>
+    </a>
+  </div>
+</section>
+
+<div class="finder-float">
+  <button class="finder-float-btn" onclick="GG.open()">
+    <span class="gift-icon">🎁</span> Find the Perfect Gift
+  </button>
+</div>
+
+<div id="finder-placeholder"></div>
+<div id="footer-placeholder"></div>
+
+<script src="../js/components.js"></script>
+<script src="../js/main.js"></script>
+<script>
+  document.getElementById('nav-placeholder').innerHTML = renderNav('rings');
+  document.getElementById('finder-placeholder').innerHTML = renderFinderModal();
+  document.getElementById('footer-placeholder').innerHTML = renderFooter();
+</script>
+<script src="../js/ginchy-widget.js"></script>
+</body>
+</html>

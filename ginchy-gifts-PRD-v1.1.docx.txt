@@ -1,0 +1,420 @@
+﻿Ginchy Gifts — PRD v1.1CONFIDENTIAL
+
+
+PRODUCT REQUIREMENTS DOCUMENT
+Ginchy Gifts
+AI-Powered Gift Finder Widget for Jewelry Stores
+
+
+Product name
+	Ginchy Gifts
+	Owner
+	Annie
+	Version
+	1.1 — MVP (Updated)
+	Date
+	March 2026
+	Status
+	Ready for development
+	Demo store
+	Lumière Jewels (fake store, Netlify hosted)
+	Target market
+	Independent jewelry stores — Squarespace, Wix, Shopify, WooCommerce
+	Revenue model
+	Setup fee + optional monthly retainer or hosting add-on
+	Tech stack
+	Vanilla JS + Netlify Functions + Claude Haiku 4.5 + Google Sheets / CSV
+	
+
+
+
+1. Executive Summary
+Ginchy Gifts is a lightweight AI-powered gift finder widget that embeds into any jewelry store website. A customer answers 4 guided questions — recipient, occasion, budget, and style — and receives 2 personalised product recommendations with photos, prices, and a direct link to the product page. Every question includes an “All” option and an open-ended “Other…” input so customers are never forced into a box that doesn’t fit.
+
+
+The widget is named Ginchy Gifts and is Annie’s freelance product. It is installed on client websites as a white-label or branded add-on. The demo is hosted on a fake luxury jewelry store called Lumière Jewels, deployed to Netlify, and used as a LinkedIn portfolio piece and client pitch tool.
+
+
+
+
+2. Problem Statement
+2.1 Customer problem
+* Gift buyers have no idea what to choose from a catalog of 50–200+ jewelry items
+* They don’t know the recipient’s ring size, metal preference, or stone taste
+* Existing quiz options force them into rigid answer boxes — no room for “grandma” or “dainty”
+* Mobile shoppers won’t type into a chatbot — they need tap-only interactions
+* Decision paralysis causes abandonment — jewelry e-commerce averages 79.84% cart abandonment
+
+
+2.2 Store owner problem
+* Average jewelry e-commerce conversion rate is only 0.94%
+* Chatbot solutions require weeks to set up and constant maintenance
+* Quiz apps (Octane AI, RevenueHunt) cost $50–$1,500/month — unaffordable for small independents
+* Product catalogs have no style/occasion/recipient tags — manual tagging is time-consuming
+
+
+
+
+3. Solution — Ginchy Gifts
+Ginchy Gifts is a four-step guided widget. Every question has a set of button options plus an “All” button (skip this filter) and an “Other…” input for free text. Custom answers are normalised through a synonym map (e.g. “grandma” → Mom, “dainty” → Minimalist) before reaching Claude. Genuinely new answers (e.g. “colleague”, “promotion”) are passed to Claude as context and logged to GA4 for future option additions.
+
+
+A single Claude Haiku API call generates 4 ranked recommendations. The widget displays 2 with product photos as the primary visual element. A “Show me different picks” button reveals the other 2 from the same response — zero additional API cost.
+
+
+3.1 Key design decisions
+* All option: "All" option on each question
+Skips that filter entirely. Claude matches on the remaining criteria only. Removes drop-off from customers who don’t know the answer.
+
+
+* Other… input: Open-ended "Other…" input on all non-budget questions
+Expands a text field. Answer is normalised via synonym map server-side. If genuinely novel, Claude receives both the raw answer and a note to interpret it generously. Logged to GA4 as custom_answer event.
+
+
+* Image first: Image-first result cards
+Product photo fills the card top in a 1:1 square. Name, price, and AI-generated reason sit below. Research shows gift buyers respond to visual appeal before reading product names.
+
+
+* Result reserve: 4 results returned, 2 shown
+Claude returns 4 ranked picks in one call. Widget shows 2. Reserve 2 load on "Show me different picks" with no additional API cost.
+
+
+
+
+4. Product Catalog — Structure & Tagging
+4.1 CSV structure
+The product catalog is maintained as a CSV file (products.csv) with the following columns:
+
+
+Column
+	Type
+	Description
+	Example
+	id
+	string
+	Unique product ID
+	ring-001
+	name
+	string
+	Product display name
+	Soleil Solitaire Ring
+	price
+	number
+	Price in USD
+	340
+	category
+	string
+	rings / necklaces / earrings / bracelets
+	rings
+	material
+	string
+	Primary metal
+	18k Yellow Gold
+	stone
+	string
+	Gemstone or None
+	Diamond 0.5ct
+	image_url
+	string
+	Full image URL (Unsplash for demo)
+	https://images.unsplash.com/…
+	product_url
+	string
+	Relative URL to product page
+	/pages/product-ring-1.html
+	description
+	string
+	Full product description text
+	Round brilliant diamond…
+	style_tags
+	semi-colon list
+	Style categories
+	Classic;Romantic
+	occasion_tags
+	semi-colon list
+	Occasion fit
+	Anniversary;Birthday
+	recipient_tags
+	semi-colon list
+	Recipient types
+	Partner;Mom;Myself
+	ai_description
+	string
+	One evocative sentence for Claude
+	A timeless solitaire…
+	
+
+4.2 AI tagging — image + text analysis
+At setup time, a one-time script (tag-products.mjs) runs against the catalog. For each product it:
+* Fetches the product image and encodes it as base64
+* Sends the image + text description to Claude Haiku in a single API call
+* Claude analyses both visually (colour, texture, silhouette, weight) and semantically (material, stone, price)
+* Returns style_tags, occasion_tags, recipient_tags, and ai_description as JSON
+* Output is written to products-tagged.json — used by the widget function at runtime
+
+
+Cost: approximately $0.05 for 36 products including image analysis. Re-run whenever new products are added to the catalog.
+
+
+4.3 Handling untagged or custom styles
+If a customer types a custom style like “dainty” and no product has that exact tag, Claude receives the full catalog descriptions and reasons across them to find the closest visual and semantic match. This works because the ai_description field is derived from image analysis — a “slim 1mm cable chain” will match “dainty” even without an explicit tag.
+
+
+
+
+5. Technical Architecture
+5.1 Stack
+
+
+Component
+	Technology
+	Cost
+	Widget frontend
+	Vanilla HTML/CSS/JS (ginchy-widget.js) — single drop-in file
+	Free
+	API proxy
+	Netlify serverless function (recommend.mjs)
+	Free — 125K calls/mo
+	AI model
+	Claude Haiku 4.5 — claude-haiku-4-5-20251001
+	~$0.001/session
+	Product catalog
+	CSV → JSON — converted once, read by function at runtime
+	Free
+	Hosting
+	Netlify free tier — drag-and-drop deploy
+	Free
+	Feedback
+	Tally.so free tier — unlimited responses
+	Free
+	Analytics
+	Google Analytics 4 custom events
+	Free
+	AI tagger
+	tag-products.mjs — run once locally at setup
+	~$0.05 one-time
+	
+
+5.2 Why Netlify (not Vercel or other)
+* Drag-and-drop deploy — no CLI, no GitHub required for first deploy
+* Serverless functions included free — 125,000 calls/month
+* Environment variables UI is simple — one field for ANTHROPIC_API_KEY
+* API key stays server-side in the function — never exposed in browser
+* Free tier handles any volume a small jewelry store would generate
+
+
+5.3 Why no database
+* The widget is fully stateless — one API call per session, no sessions to track
+* Customer answers live in browser memory only — cleared on page refresh
+* Product catalog is a static JSON file read by the serverless function
+* Feedback goes to Tally.so, analytics to GA4 — no backend to maintain
+* A database is only needed when building a multi-tenant self-serve SaaS (Phase 4+)
+
+
+5.4 Synonym map — custom answer normalisation
+The Netlify function contains a SYNONYM_MAP object with 50+ entries mapping common custom answers to canonical widget options. Examples:
+
+
+Customer types
+	Normalised to
+	Category
+	"grandma", "nana", "gran"
+	Mom
+	Recipient
+	"dad", "father", "grandpa"
+	Dad (new option)
+	Recipient
+	"husband", "wife", "fiancé"
+	Partner
+	Recipient
+	"graduation", "grad"
+	Graduation
+	Occasion
+	"valentine's day", "vday"
+	Anniversary
+	Occasion
+	"christmas", "xmas", "diwali"
+	Holiday
+	Occasion
+	"dainty", "delicate", "tiny"
+	Dainty / Minimalist
+	Style
+	"boho", "earthy", "organic"
+	Bohemian
+	Style
+	"modern", "geometric"
+	Modern
+	Style
+	
+
+
+
+6. User Flow
+1. Customer clicks the floating “Ginchy Gifts 🎁” button — modal opens over the current page
+2. Step 1 — Who are you shopping for? Options: Partner, Mom, Dad, Friend, Myself, All, Other…
+3. Step 2 — Occasion? Options: Birthday, Anniversary, Holiday, Just because, All, Other…
+4. Step 3 — Budget? Options: Under $100, $100–200, $200–400, $400+, All
+5. Step 4 — Style? Options: Minimalist, Classic & timeless, Bold & statement, Bohemian, All, Other…
+6. Answers posted to Netlify function — synonym map normalises custom answers server-side
+7. One Claude Haiku call returns 4 ranked recommendations as JSON
+8. Results enriched with image_url, product_url, ai_description from catalog
+9. Widget shows top 2 — image first, name, price, reason, View piece CTA
+10. “Show me different picks” reveals reserve 2 — no extra API call
+11. “View piece” links directly to product page on the store
+
+
+
+
+7. Pricing Model
+7.1 Client-facing tiers
+
+
+Tier
+	Price
+	Includes
+	Best for
+	Starter setup
+	$149 one-time
+	Widget installed, catalog up to 100 products, AI tagging run, Tally form, 1 revision
+	Stores < 100 products
+	Growth setup
+	$199 one-time
+	As above for up to 200 products, category-based prompt splitting
+	Stores 100–200 products
+	Large setup
+	$249 one-time
+	Full catalog, Shopify/WooCommerce API sync, category routing
+	Stores 200+ products
+	Hosting add-on
+	$9/month
+	API costs covered, widget live, Annie’s key used
+	One-time clients who want zero hassle
+	Retainer — basic
+	$49/month after setup
+	Seasonal catalog updates, monthly GA4 report, support
+	Active independents
+	Retainer — premium
+	$79/month after setup
+	Live Shopify API sync, conversational follow-up, priority
+	Shopify/WooCommerce stores
+	
+
+7.2 API cost reality
+Client holds their own Anthropic API key for one-time installs (Option B). For retainer clients, Annie holds the key and absorbs the cost (under $2/month per client at typical volumes). The admin dashboard on each install shows the client a live cost calculator so they have full transparency regardless of model.
+
+
+
+
+8. Go-to-Market Plan
+Phase 1 — Week 1: LinkedIn demo
+* Deploy Lumière demo store with Ginchy Gifts widget to Netlify
+* Run tag-products.mjs on the 36-product CSV catalog
+* Record 60-second Loom showing the full widget flow on the live URL
+* LinkedIn post: “Built Ginchy Gifts — an AI gift finder for jewelry stores — in a weekend”
+
+
+Phase 2 — Weeks 2–3: First 3 clients (free)
+* DM 3 independent jewelers on Instagram or Etsy
+* Install Ginchy Gifts free in exchange for a testimonial and GA4 access
+* Target Squarespace and Wix stores first — easiest iframe embed, no code access needed
+
+
+Phase 3 — Month 2: Monetise
+* Case study from free installs: before/after session data from GA4
+* Start charging $149 setup + $9/month hosting or $49/month retainer
+* LinkedIn content flywheel: one client story per week
+
+
+Phase 4 — Month 3+: Scale
+* 10 retainer clients at $49/mo = $490 MRR, total API costs ~$5/mo
+* Expand to other niches: candles, skincare, pet stores — same widget, different catalog
+* Self-serve: store owner uploads CSV → gets embed code → no manual Annie setup
+
+
+
+
+9. Feedback & Analytics
+9.1 GA4 events fired by the widget
+
+
+Event name
+	When fired
+	Parameters
+	widget_opened
+	Gift button clicked
+	page_url
+	widget_completed
+	All 4 steps answered
+	recipient, occasion, budget, style
+	custom_answer
+	Other… field submitted
+	question, answer (raw text)
+	rec_shown
+	Result card rendered
+	product_name, rank
+	rec_clicked
+	View piece CTA tapped
+	product_name, product_price
+	more_clicked
+	"Show me different picks" tapped
+	style
+	
+
+9.2 Feedback collection — Tally.so
+* One Tally form per client: “Was this helpful?” (thumbs) + optional open text
+* Widget fires Tally embed after result is shown (or on widget close)
+* Tally free tier: unlimited responses, auto-export to Google Sheets
+* Annie reviews weekly — custom_answer logs reveal new options to add in future widget versions
+
+
+
+
+10. Out of Scope — MVP
+* User accounts or saved recommendations
+* Cart integration or in-widget checkout
+* Email capture or CRM integration
+* Multi-language support
+* Client self-service admin dashboard (Phase 4)
+* Persistent memory of new custom answers across sessions (stateless MVP)
+
+
+
+
+11. Success Metrics
+
+
+Metric
+	Target
+	Measured by
+	Widget completion rate
+	>60% of openers finish all 4 steps
+	GA4 — widget_completed / widget_opened
+	Product click-through
+	>40% of completions click View piece
+	GA4 — rec_clicked / widget_completed
+	Helpfulness rating
+	>80% thumbs-up
+	Tally.so responses
+	Custom answer rate
+	<15% of sessions (healthy floor)
+	GA4 — custom_answer events
+	Setup time per client
+	<3 hours total
+	Annie’s own time log
+	Month 3 MRR
+	$300+
+	Invoice tracking
+	
+
+
+
+12. Open Questions
+* Should "Dad" be a permanent recipient option given volume? (currently in synonym map — promote to main option if custom_answer data confirms demand)
+* At what client volume does absorbing API costs become a liability? Estimated threshold: 30+ clients at 1,000 sessions/month each. Build billing passthrough before that point.
+* "Show me different picks" — current: serves reserve 2 from same call. Future: should a second Claude call with a “show me something different” instruction be offered as a premium feature?
+* How should Ginchy Gifts be branded on client sites? Full Ginchy branding, white-label, or client’s own name with “powered by Ginchy”?
+
+
+Ginchy Gifts — PRD v1.1
+Prepared by Annie · March 2026 · Confidential
+Annie — Ginchy GiftsPage  of

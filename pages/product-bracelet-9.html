@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Éclat Pavé Cuff — Lumière Jewels</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<style>
+@keyframes fadeUp { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+.detail-info > * { animation: fadeUp 0.5s ease both; }
+.detail-info > *:nth-child(1){animation-delay:0.05s}
+.detail-info > *:nth-child(2){animation-delay:0.1s}
+.detail-info > *:nth-child(3){animation-delay:0.15s}
+.detail-info > *:nth-child(4){animation-delay:0.2s}
+.detail-info > *:nth-child(5){animation-delay:0.25s}
+.detail-info > *:nth-child(6){animation-delay:0.3s}
+.detail-info > *:nth-child(7){animation-delay:0.35s}
+.detail-info > *:nth-child(8){animation-delay:0.4s}
+
+.related-section { padding: 4rem 3rem; border-top: 0.5px solid var(--border); }
+.related-section h2 { font-family: var(--font-display); font-size: 1.8rem; font-weight: 300; margin-bottom: 2rem; }
+.related-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+@media(max-width:900px){ .related-grid { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<div class="breadcrumb" style="margin-top:62px">
+  <a href="../index.html">Home</a> &nbsp;/&nbsp;
+  <a href="bracelets.html">Bracelets</a> &nbsp;/&nbsp;
+  <span>Éclat Pavé Cuff</span>
+</div>
+
+<div class="detail-layout">
+
+  <div class="detail-gallery">
+    <img id="main-img"
+      src="https://www.christinaaddisonjewelry.com/cdn/shop/products/4164941_master_large.jpeg?v=1523984585"
+      alt="Éclat Pavé Cuff">
+    <div class="gallery-thumbs">
+      <img class="gallery-thumb active"
+        src="https://www.christinaaddisonjewelry.com/cdn/shop/products/4164941_master_large.jpeg?v=1523984585"
+        onclick="switchGallery('https://www.christinaaddisonjewelry.com/cdn/shop/products/4164941_master_large.jpeg?v=1523984585',this)"
+        alt="View 1">
+      <img class="gallery-thumb"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ1k1jeO0mYY2qkIE4BpGmzo5jbgqx7H6VCA&amp;s"
+        onclick="switchGallery('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ1k1jeO0mYY2qkIE4BpGmzo5jbgqx7H6VCA&s',this)"
+        alt="View 2">
+      <img class="gallery-thumb"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtOGSmlDYWzjkAj-9HxQi6g11RzJnYmPRuwg&amp;s"
+        onclick="switchGallery('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtOGSmlDYWzjkAj-9HxQi6g11RzJnYmPRuwg&s',this)"
+        alt="View 3">
+      <img class="gallery-thumb"
+        src="https://i.etsystatic.com/22197967/r/il/32100f/5478357654/il_fullxfull.5478357654_6t4g.jpg"
+        onclick="switchGallery('https://i.etsystatic.com/22197967/r/il/32100f/5478357654/il_fullxfull.5478357654_6t4g.jpg',this)"
+        alt="View 4">
+    </div>
+  </div>
+
+  <div class="detail-info">
+    <p class="detail-eyebrow">Bracelets · 18k White Gold</p>
+    <h1 class="detail-name">Éclat Pavé Cuff</h1>
+    <p class="detail-price">$620</p>
+
+    <div class="detail-divider"></div>
+
+    <p class="detail-desc">
+      Wide pavé diamond cuff in 18k white gold. 0.8ct total diamond weight set across the full surface. The most indulgent piece in the collection.
+    </p>
+
+    <div class="detail-specs">
+      <div class="spec-row"><span class="spec-label">Metal</span><span class="spec-val">18k White Gold</span></div>
+      <div class="spec-row"><span class="spec-label">Stone / detail</span><span class="spec-val">Diamond pavé 0.8ct total</span></div>
+      <div class="spec-row"><span class="spec-label">SKU</span><span class="spec-val">bracelet-009</span></div>
+      <div class="spec-row"><span class="spec-label">Delivery</span><span class="spec-val">3–5 business days, complimentary</span></div>
+    </div>
+
+
+    <button class="btn-add" onclick="addToCart('Éclat Pavé Cuff')" style="margin-top:1.75rem">Add to Cart — $620</button>
+    <button class="btn-wishlist-full">Save to Wishlist ♡</button>
+
+    <div class="detail-assurance">
+      <div class="assurance-item"><div class="assurance-icon">✦</div><div class="assurance-text">Free<br>shipping</div></div>
+      <div class="assurance-item"><div class="assurance-icon">↩</div><div class="assurance-text">30-day<br>returns</div></div>
+      <div class="assurance-item"><div class="assurance-icon">◈</div><div class="assurance-text">Gift<br>wrapping</div></div>
+      <div class="assurance-item"><div class="assurance-icon">⬡</div><div class="assurance-text">Certified<br>quality</div></div>
+    </div>
+  </div>
+
+</div>
+
+<section class="related-section">
+  <h2>You may also love</h2>
+  <div class="related-grid">
+    <a class="product-card" href="product-bracelet-1.html">
+      <div class="prod-img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ1k1jeO0mYY2qkIE4BpGmzo5jbgqx7H6VCA&amp;s" alt="Ondine Hammered Bangle" loading="lazy">
+      </div>
+      <p class="prod-meta">Bracelet · Sterling Silver</p>
+      <p class="prod-name">Ondine Hammered Bangle</p>
+      <p class="prod-price"><strong>$89</strong></p>
+    </a>
+    <a class="product-card" href="product-bracelet-2.html">
+      <div class="prod-img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtOGSmlDYWzjkAj-9HxQi6g11RzJnYmPRuwg&amp;s" alt="Chaîne Delicate Bracelet" loading="lazy">
+      </div>
+      <p class="prod-meta">Bracelet · 14k Gold</p>
+      <p class="prod-name">Chaîne Delicate Bracelet</p>
+      <p class="prod-price"><strong>$145</strong></p>
+    </a>
+    <a class="product-card" href="product-bracelet-3.html">
+      <div class="prod-img">
+        <img src="https://i.etsystatic.com/22197967/r/il/32100f/5478357654/il_fullxfull.5478357654_6t4g.jpg" alt="Gemme Tennis Bracelet" loading="lazy">
+      </div>
+      <p class="prod-meta">Bracelet · 18k White Gold</p>
+      <p class="prod-name">Gemme Tennis Bracelet</p>
+      <p class="prod-price"><strong>$390</strong></p>
+    </a>
+    <a class="product-card" href="product-bracelet-4.html">
+      <div class="prod-img">
+        <img src="https://i.etsystatic.com/58458878/r/il/833c2c/7590903165/il_340x270.7590903165_jyo7.jpg" alt="Forme Sculptural Cuff" loading="lazy">
+      </div>
+      <p class="prod-meta">Bracelet · 18k Gold</p>
+      <p class="prod-name">Forme Sculptural Cuff</p>
+      <p class="prod-price"><strong>$480</strong></p>
+    </a>
+  </div>
+</section>
+
+<div class="finder-float">
+  <button class="finder-float-btn" onclick="GG.open()">
+    <span class="gift-icon">🎁</span> Find the Perfect Gift
+  </button>
+</div>
+
+<div id="finder-placeholder"></div>
+<div id="footer-placeholder"></div>
+
+<script src="../js/components.js"></script>
+<script src="../js/main.js"></script>
+<script>
+  document.getElementById('nav-placeholder').innerHTML = renderNav('bracelets');
+  document.getElementById('finder-placeholder').innerHTML = renderFinderModal();
+  document.getElementById('footer-placeholder').innerHTML = renderFooter();
+</script>
+<script src="../js/ginchy-widget.js"></script>
+</body>
+</html>

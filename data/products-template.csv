@@ -1,0 +1,2 @@
+id,name,price,category,material,stone,image_url,product_url,description,style_tags,occasion_tags,recipient_tags,ai_description
+your-id-001,Product Name,199,rings,14k Yellow Gold,None,https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&q=80,/pages/product-ring-1.html,"Short customer-facing description. No commas here or use quotes.",,,,

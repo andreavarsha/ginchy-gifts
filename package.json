@@ -1,0 +1,27 @@
+{
+  "name": "ginchy-gifts",
+  "version": "1.0.0",
+  "description": "Ginchy Gifts — AI-powered gift finder widget for jewelry stores",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "netlify dev",
+    "tag": "node tag-products.mjs",
+    "tag:new": "node tag-products.mjs --new-only",
+    "csv": "node csv-to-json.mjs",
+    "json:csv": "node json-to-csv.mjs",
+    "strip-tags": "node strip-catalog-tags.mjs",
+    "catalog:template": "node export-template-csv.mjs",
+    "catalog:from-csv": "node csv-to-json.mjs",
+    "catalog:tag-new": "node catalog-tag-new.mjs",
+    "catalog:sync-tagged": "node sync-tagged-to-csv.mjs",
+    "catalog:reset-json": "node catalog-reset-json.mjs",
+    "catalog:merge-tagged": "node merge-catalog-into-tagged.mjs",
+    "deploy": "netlify deploy --prod"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}

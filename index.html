@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumière Jewels — Fine Jewelry</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='24' font-size='24'%3E💎%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.hero{min-height:100vh;display:flex;align-items:center;padding:8rem 3rem 4rem;position:relative;overflow:hidden}
+.hero::after{content:'';position:absolute;top:0;right:0;width:52%;height:100%;background:var(--warm);z-index:0}
+.hero-content{position:relative;z-index:2;max-width:520px}
+.hero-eyebrow{font-size:.62rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem}
+.hero-title{font-family:var(--font-display);font-size:clamp(3rem,6vw,5.5rem);font-weight:300;line-height:1.05;letter-spacing:.02em;margin-bottom:1.5rem}
+.hero-title em{font-style:italic;color:var(--gold)}
+.hero-sub{font-size:.88rem;color:var(--mid);max-width:380px;margin-bottom:2.5rem;line-height:1.85}
+.hero-actions{display:flex;gap:1.25rem;align-items:center;flex-wrap:wrap}
+.btn-primary{background:var(--charcoal);color:var(--cream);font-family:var(--font-body);font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;padding:.9rem 2rem;border:none;cursor:pointer;transition:background .2s;text-decoration:none}
+.btn-primary:hover{background:var(--gold-dark)}
+.btn-ghost{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);text-decoration:none;border-bottom:0.5px solid var(--mid);padding-bottom:2px;transition:color .2s,border-color .2s;cursor:pointer;background:none;border-top:none;border-left:none;border-right:none;font-family:var(--font-body)}
+.btn-ghost:hover{color:var(--gold);border-color:var(--gold)}
+.hero-image{position:absolute;right:4%;top:50%;transform:translateY(-50%);z-index:1;width:44%;max-width:560px;aspect-ratio:3/4;overflow:hidden}
+.hero-image img{width:100%;height:100%;object-fit:cover;display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero-content>*{animation:fadeUp .7s ease both}
+.hero-content>*:nth-child(1){animation-delay:.1s}
+.hero-content>*:nth-child(2){animation-delay:.22s}
+.hero-content>*:nth-child(3){animation-delay:.38s}
+.hero-content>*:nth-child(4){animation-delay:.52s}
+.section{padding:5rem 3rem}
+.section-eyebrow{font-size:.62rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
+.section-title{font-family:var(--font-display);font-size:clamp(2rem,4vw,3rem);font-weight:300;margin-bottom:2.5rem}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.cat-card{text-decoration:none;color:inherit;display:block;overflow:hidden}
+.cat-card:hover .cat-img img{transform:scale(1.05)}
+.cat-card:hover .cat-name{color:var(--gold-dark)}
+.cat-img{width:100%;aspect-ratio:3/4;overflow:hidden;margin-bottom:1rem}
+.cat-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.cat-name{font-family:var(--font-display);font-size:1.35rem;font-weight:300;transition:color .2s}
+.cat-count{font-size:.7rem;letter-spacing:.08em;color:var(--mid)}
+.featured-strip{background:var(--warm);padding:5rem 3rem}
+.ginchy-banner{background:var(--charcoal);padding:5rem 3rem;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.banner-eyebrow{font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-light);margin-bottom:.75rem}
+.banner-title{font-family:var(--font-display);font-size:clamp(2rem,4vw,3.2rem);font-weight:300;color:var(--cream);line-height:1.15;margin-bottom:1rem}
+.banner-title span{font-style:italic;color:var(--gold-light)}
+.banner-sub{font-size:.88rem;color:rgba(250,248,243,.4);line-height:1.8;margin-bottom:2rem;max-width:380px}
+.btn-gold{background:var(--gold);color:var(--charcoal);font-family:var(--font-body);font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;padding:.9rem 2rem;border:none;cursor:pointer;font-weight:500;transition:background .2s}
+.btn-gold:hover{background:var(--gold-light)}
+.banner-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.stat-item{border-top:0.5px solid rgba(201,168,76,.22);padding-top:1.25rem}
+.stat-num{font-family:var(--font-display);font-size:2.2rem;font-weight:300;color:var(--gold-light);line-height:1}
+.stat-label{font-size:.7rem;letter-spacing:.1em;color:rgba(250,248,243,.35);margin-top:.4rem;text-transform:uppercase}
+@media(max-width:960px){
+  .hero{padding:7rem 1.5rem 3rem}.hero::after,.hero-image{display:none}
+  .section,.featured-strip{padding:3rem 1.5rem}
+  .cat-grid{grid-template-columns:1fr 1fr;gap:1rem}
+  .ginchy-banner{grid-template-columns:1fr;gap:2.5rem;padding:3rem 1.5rem}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="index.html">Lumi<span>è</span>re</a>
+  <ul class="nav-links">
+    <li><a href="pages/rings.html">Rings</a></li>
+    <li><a href="pages/necklaces.html">Necklaces</a></li>
+    <li><a href="pages/earrings.html">Earrings</a></li>
+    <li><a href="pages/bracelets.html">Bracelets</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-gift" onclick="GG.open()">Ginchy Gifts 🎁</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <p class="hero-eyebrow">Fine Jewelry — Handcrafted since 1987</p>
+    <h1 class="hero-title">Every piece<br>tells a <em>story</em></h1>
+    <p class="hero-sub">Handcrafted in 14k and 18k gold with ethically sourced gemstones. Designed to be worn for generations.</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="pages/rings.html">Shop Collections</a>
+      <button class="btn-ghost" onclick="GG.open()">Find the perfect gift →</button>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="data/775db858eddf04a41544d7c513e83d8f.jpg" alt="Fine gold and diamond jewelry" loading="lazy">
+  </div>
+</section>
+
+<section class="section">
+  <p class="section-eyebrow">Browse by category</p>
+  <h2 class="section-title">Our Collections</h2>
+  <!-- Category images: first product per category in data/products.csv (keep in sync when catalog changes) -->
+  <div class="cat-grid">
+    <a class="cat-card" href="pages/rings.html">
+      <div class="cat-img"><img src="https://tse4.mm.bing.net/th/id/OIP.2kBjMbq7k7UJaQPFAsnadAHaHa?rs=1&amp;pid=ImgDetMain&amp;o=7&amp;rm=3" alt="Rings" loading="lazy"></div>
+      <p class="cat-name">Rings</p><p class="cat-count">9 pieces</p>
+    </a>
+    <a class="cat-card" href="pages/necklaces.html">
+      <div class="cat-img"><img src="https://diamondtreats.co.uk/pub/media/catalog/product/g/1/g1_pk_wither7_copy2.jpg" alt="Necklaces" loading="lazy"></div>
+      <p class="cat-name">Necklaces</p><p class="cat-count">9 pieces</p>
+    </a>
+    <a class="cat-card" href="pages/earrings.html">
+      <div class="cat-img"><img src="https://i.vimeocdn.com/video/1677420031-70bccb44570ec9faef6ff251c3ef19c8ba314b2dc9563d4b90e1c39db7e40ada-d?region=us" alt="Earrings" loading="lazy"></div>
+      <p class="cat-name">Earrings</p><p class="cat-count">9 pieces</p>
+    </a>
+    <a class="cat-card" href="pages/bracelets.html">
+      <div class="cat-img"><img src="https://cavaliergastown.com/cdn/shop/files/NicoleRobertsonPhoto-01437.jpg?v=1710960426&amp;width=1080" alt="Bracelets" loading="lazy"></div>
+      <p class="cat-name">Bracelets</p><p class="cat-count">9 pieces</p>
+    </a>
+  </div>
+</section>
+
+<section class="featured-strip">
+  <p class="section-eyebrow">New this season</p>
+  <h2 class="section-title">Featured Pieces</h2>
+  <div class="products-grid" style="grid-template-columns:repeat(3,1fr)">
+    <a class="product-card" href="pages/product-ring-1.html">
+      <div class="prod-img"><span class="prod-badge new">New</span><div class="prod-wishlist">♡</div>
+        <img src="https://tse4.mm.bing.net/th/id/OIP.2kBjMbq7k7UJaQPFAsnadAHaHa?rs=1&amp;pid=ImgDetMain&amp;o=7&amp;rm=3" alt="Soleil Solitaire Ring" loading="lazy"></div>
+      <p class="prod-meta">Ring · 18k Yellow Gold</p>
+      <p class="prod-name">Soleil Solitaire Ring</p>
+      <p class="prod-price"><strong>$340</strong> · Diamond 0.5ct</p>
+    </a>
+    <a class="product-card" href="pages/product-necklace-1.html">
+      <div class="prod-img"><span class="prod-badge">Bestseller</span><div class="prod-wishlist">♡</div>
+        <img src="https://diamondtreats.co.uk/pub/media/catalog/product/g/1/g1_pk_wither7_copy2.jpg" alt="Larme Pearl Pendant" loading="lazy"></div>
+      <p class="prod-meta">Necklace · 14k Yellow Gold</p>
+      <p class="prod-name">Larme Pearl Pendant</p>
+      <p class="prod-price"><strong>$195</strong> · Freshwater pearl</p>
+    </a>
+    <a class="product-card" href="pages/product-earring-1.html">
+      <div class="prod-img"><div class="prod-wishlist">♡</div>
+        <img src="https://ivyandrose.com/cdn/shop/files/8c5befea446559606a23708e6cdc6b92_cd524d74-7cde-41e5-a8e1-dc8834937f04.jpg?v=1765583882" alt="Goutte Drop Earrings" loading="lazy"></div>
+      <p class="prod-meta">Earrings · 14k Yellow Gold</p>
+      <p class="prod-name">Goutte Drop Earrings</p>
+      <p class="prod-price"><strong>$158</strong> · Emerald + Diamond</p>
+    </a>
+  </div>
+</section>
+
+<section class="ginchy-banner">
+  <div>
+    <p class="banner-eyebrow">Powered by Ginchy Gifts · AI</p>
+    <h2 class="banner-title">Not sure what to get?<br>Let <span>Ginchy</span> decide.</h2>
+    <p class="banner-sub">Answer 4 quick questions about who you're shopping for and get 2 personalised picks from our collection — in under 60 seconds.</p>
+    <button class="btn-gold" onclick="GG.open()">Try Ginchy Gifts 🎁</button>
+  </div>
+  <div class="banner-stats">
+    <div class="stat-item"><p class="stat-num">4</p><p class="stat-label">Questions</p></div>
+    <div class="stat-item"><p class="stat-num">60s</p><p class="stat-label">Average time</p></div>
+    <div class="stat-item"><p class="stat-num">36</p><p class="stat-label">Products</p></div>
+    <div class="stat-item"><p class="stat-num">Free</p><p class="stat-label">No account</p></div>
+    <div class="stat-item"><p class="stat-num">AI</p><p class="stat-label">Claude powered</p></div>
+    <div class="stat-item"><p class="stat-num">∞</p><p class="stat-label">Custom answers</p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="footer-logo">Lumière</span>
+      <p>Fine jewelry handcrafted in 14k and 18k gold. Gift finder powered by <strong style="color:rgba(201,168,76,.7)">Ginchy Gifts</strong>.</p>
+    </div>
+    <div class="footer-col"><h4>Collections</h4><ul>
+      <li><a href="pages/rings.html">Rings</a></li>
+      <li><a href="pages/necklaces.html">Necklaces</a></li>
+      <li><a href="pages/earrings.html">Earrings</a></li>
+      <li><a href="pages/bracelets.html">Bracelets</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Service</h4><ul>
+      <li><a href="#">Sizing guide</a></li>
+      <li><a href="#">Care instructions</a></li>
+      <li><a href="#">Returns</a></li>
+      <li><a href="#">Gift wrapping</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Ginchy Gifts</h4><ul>
+      <li><a href="#">How it works</a></li>
+      <li><a href="#">Add to your store</a></li>
+      <li><a href="#">Contact Annie</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Lumière Jewels · Demo store</span>
+    <span>Gift finder by <strong>Ginchy Gifts</strong> · Powered by Claude AI</span>
+  </div>
+</footer>
+
+<script src="js/ginchy-widget.js"></script>
+</body>
+</html>

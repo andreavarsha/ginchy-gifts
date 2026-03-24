@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bracelets — Lumière Jewels</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<style>
+@keyframes fadeUp { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
+.product-card { animation: fadeUp 0.5s ease both; }
+.product-card:nth-child(1){animation-delay:0.05s}.product-card:nth-child(2){animation-delay:0.1s}.product-card:nth-child(3){animation-delay:0.15s}
+.product-card:nth-child(4){animation-delay:0.2s}.product-card:nth-child(5){animation-delay:0.25s}.product-card:nth-child(6){animation-delay:0.3s}
+.product-card:nth-child(7){animation-delay:0.35s}.product-card:nth-child(8){animation-delay:0.4s}.product-card:nth-child(9){animation-delay:0.45s}
+</style>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<div class="page-hero">
+  <div class="page-hero-left">
+    <p class="page-eyebrow">Fine Jewelry · Lumière</p>
+    <h1 class="page-title">Bracelets</h1>
+    <p class="page-subtitle">Bangles, tennis bracelets, and delicate chains. Layer them up or let one statement piece do the talking.</p>
+  </div>
+  <span class="page-count">9 pieces</span>
+</div>
+
+<div class="filter-bar">
+  <div class="filter-pills">
+    <button class="pill active" onclick="filterProducts('all',this)">All</button>
+    <button class="pill" onclick="filterProducts('bangle',this)">Bangles</button>
+    <button class="pill" onclick="filterProducts('tennis',this)">Tennis</button>
+    <button class="pill" onclick="filterProducts('chain',this)">Chains</button>
+    <button class="pill" onclick="filterProducts('cuff',this)">Cuffs</button>
+  </div>
+  <select class="sort-select">
+    <option>Sort: Featured</option>
+    <option>Price: Low to High</option>
+    <option>Price: High to Low</option>
+    <option>Newest</option>
+  </select>
+</div>
+
+<section class="grid-section">
+  <div class="products-grid" id="product-grid">
+
+    <a class="product-card" href="product-bracelet-1.html" data-category="bangle">
+      <div class="prod-img">
+        <span class="prod-badge">Bestseller</span>
+        <div class="prod-wishlist">♡</div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ1k1jeO0mYY2qkIE4BpGmzo5jbgqx7H6VCA&amp;s" alt="Ondine Hammered Bangle" loading="lazy">
+      </div>
+      <p class="prod-meta">Bangle · Sterling Silver</p>
+      <p class="prod-name">Ondine Hammered Bangle</p>
+      <p class="prod-price"><strong>$89</strong> · Hand-hammered silver</p>
+    </a>
+
+    <a class="product-card" href="product-bracelet-2.html" data-category="chain">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtOGSmlDYWzjkAj-9HxQi6g11RzJnYmPRuwg&amp;s" alt="Chaîne Delicate Bracelet" loading="lazy">
+      </div>
+      <p class="prod-meta">Chain · 14k Gold</p>
+      <p class="prod-name">Chaîne Delicate Bracelet</p>
+      <p class="prod-price"><strong>$145</strong> · Adjustable 6.5&quot;–7.5&quot;</p>
+    </a>
+
+    <a class="product-card" href="product-bracelet-3.html" data-category="tennis">
+      <div class="prod-img">
+        <span class="prod-badge new">New</span>
+        <div class="prod-wishlist">♡</div>
+        <img src="https://i.etsystatic.com/22197967/r/il/32100f/5478357654/il_fullxfull.5478357654_6t4g.jpg" alt="Gemme Tennis Bracelet" loading="lazy">
+      </div>
+      <p class="prod-meta">Tennis · 18k White Gold</p>
+      <p class="prod-name">Gemme Tennis Bracelet</p>
+      <p class="prod-price"><strong>$390</strong> · Diamond 1.5ct total</p>
+    </a>
+
+    <a class="product-card" href="product-bracelet-4.html" data-category="cuff">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://i.etsystatic.com/58458878/r/il/833c2c/7590903165/il_340x270.7590903165_jyo7.jpg" alt="Forme Sculptural Cuff" loading="lazy">
+      </div>
+      <p class="prod-meta">Cuff · 18k Gold</p>
+      <p class="prod-name">Forme Sculptural Cuff</p>
+      <p class="prod-price"><strong>$480</strong> · Wide open cuff</p>
+    </a>
+
+    <a class="product-card" href="product-bracelet-5.html" data-category="bangle">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://assayjewelers.com/cdn/shop/files/Tri-Color-Interlocking-Bangle-in-18k-White-Rose-and-Yellow-Gold-Bangles-2_2048x.jpg?v=1747309840" alt="Trio Stacking Bangles" loading="lazy">
+      </div>
+      <p class="prod-meta">Bangles · 14k Gold</p>
+      <p class="prod-name">Trio Stacking Bangles</p>
+      <p class="prod-price"><strong>$210</strong> · Set of 3 tri-color</p>
+    </a>
+
+    <a class="product-card" href="product-bracelet-6.html" data-category="chain">
+      <div class="prod-img">
+        <span class="prod-badge new">New</span>
+        <div class="prod-wishlist">♡</div>
+        <img src="https://i.etsystatic.com/7969966/r/il/098757/7215958576/il_570xN.7215958576_1dc9.jpg" alt="Maille Link Bracelet" loading="lazy">
+      </div>
+      <p class="prod-meta">Chain · 18k Gold</p>
+      <p class="prod-name">Maille Link Bracelet</p>
+      <p class="prod-price"><strong>$265</strong> · Bold oval links</p>
+    </a>
+
+    <a class="product-card" href="product-bracelet-7.html" data-category="tennis">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://cavaliergastown.com/cdn/shop/files/NicoleRobertsonPhoto-01437.jpg?v=1710960426&amp;width=1080" alt="Couleur Sapphire Tennis" loading="lazy">
+      </div>
+      <p class="prod-meta">Tennis · 14k Gold</p>
+      <p class="prod-name">Couleur Sapphire Tennis</p>
+      <p class="prod-price"><strong>$520</strong> · Blue Sapphire</p>
+    </a>
+
+    <a class="product-card" href="product-bracelet-8.html" data-category="bangle">
+      <div class="prod-img">
+        <span class="prod-badge">Low stock</span>
+        <div class="prod-wishlist">♡</div>
+        <img src="https://ferkosfinejewelry.com/cdn/shop/files/preview_images/967416817aaa416a863147b86bc5546a.thumbnail.0000000000_1024x1024.jpg?v=1732221400" alt="Torsade Twisted Bangle" loading="lazy">
+      </div>
+      <p class="prod-meta">Bangle · 14k Rose Gold</p>
+      <p class="prod-name">Torsade Twisted Bangle</p>
+      <p class="prod-price"><strong>$168</strong> · Twisted rope pattern</p>
+    </a>
+
+    <a class="product-card" href="product-bracelet-9.html" data-category="cuff">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://www.christinaaddisonjewelry.com/cdn/shop/products/4164941_master_large.jpeg?v=1523984585" alt="Éclat Pavé Cuff" loading="lazy">
+      </div>
+      <p class="prod-meta">Cuff · 18k White Gold</p>
+      <p class="prod-name">Éclat Pavé Cuff</p>
+      <p class="prod-price"><strong>$620</strong> · Diamond pavé 0.8ct total</p>
+    </a>
+
+  </div>
+</section>
+
+<div class="finder-float">
+  <button class="finder-float-btn" onclick="GG.open()">
+    <span class="gift-icon">🎁</span> Find the Perfect Gift
+  </button>
+</div>
+
+<div id="finder-placeholder"></div>
+<div id="footer-placeholder"></div>
+
+
+<script src="../js/components.js"></script>
+<script>
+  document.getElementById('nav-placeholder').innerHTML = renderNav('bracelets');
+  document.getElementById('finder-placeholder').innerHTML = renderFinderModal();
+  document.getElementById('footer-placeholder').innerHTML = renderFooter();
+
+  function filterProducts(cat, btn) {
+    document.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.product-card').forEach(card => {
+      card.style.display = (cat === 'all' || card.dataset.category === cat) ? 'block' : 'none';
+    });
+  }
+</script>
+<script src="../js/ginchy-widget.js"></script>
+</body>
+</html>

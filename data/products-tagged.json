@@ -1,0 +1,866 @@
+[
+  {
+    "id": "ring-001",
+    "name": "Soleil Solitaire Ring",
+    "price": 340,
+    "category": "rings",
+    "material": "18k Yellow Gold",
+    "stone": "Diamond 0.5ct",
+    "image_url": "https://tse4.mm.bing.net/th/id/OIP.2kBjMbq7k7UJaQPFAsnadAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "product_url": "/pages/product-ring-1.html",
+    "description": "Round brilliant diamond in a classic four-prong 18k yellow gold setting. Tapered shank with a raised gallery that catches light from every angle. GIA certificate available.",
+    "style_tags": [
+      "Classic",
+      "Modern"
+    ],
+    "occasion_tags": [
+      "Engagement",
+      "Anniversary",
+      "Wedding"
+    ],
+    "recipient_tags": [
+      "Wife"
+    ],
+    "ai_description": "A radiant solitaire that glows with timeless elegance and lasting brilliance.",
+    "visual_notes": "Round diamond in yellow gold four-prong setting, tapered band, bright and reflective"
+  },
+  {
+    "id": "ring-002",
+    "name": "Pétale Stacking Set",
+    "price": 124,
+    "category": "rings",
+    "material": "14k Rose Gold",
+    "stone": "None",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTPUurKJlhg8b2TqV_atvxr6GcxDGKFLxiNw&s",
+    "product_url": "/pages/product-ring-2.html",
+    "description": "Set of 3 slim rose gold stacking bands. Designed to layer — wear all three or one at a time. Barely-there profile that builds beautifully.",
+    "style_tags": [
+      "Minimalist",
+      "Dainty",
+      "Modern"
+    ],
+    "occasion_tags": [
+      "Everyday",
+      "Just because",
+      "Birthday"
+    ],
+    "recipient_tags": [
+      "Friend (Female)",
+      "Mom",
+      "Wife"
+    ],
+    "ai_description": "Three delicate rose gold bands designed to stack or wear solo with understated elegance.",
+    "visual_notes": "Three slim rose gold bands stacked on ring display, fine profile, warm metallic finish, minimalist aesthetic."
+  },
+  {
+    "id": "ring-003",
+    "name": "Lumière Pavé Band",
+    "price": 210,
+    "category": "rings",
+    "material": "18k White Gold",
+    "stone": "Diamond pavé 0.2ct",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLq9IJ5-2yXQsRjbZ0jsB2tnpUOyOpwkb_XQ&s",
+    "product_url": "/pages/product-ring-3.html",
+    "description": "Full pavé diamond band in 18k white gold. Brilliant from every angle. Pairs perfectly with a solitaire or wears alone as an everyday statement.",
+    "style_tags": [
+      "Classic",
+      "Dainty"
+    ],
+    "occasion_tags": [
+      "Wedding",
+      "Everyday",
+      "Anniversary"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Mom",
+      "Friend (Female)"
+    ],
+    "ai_description": "A delicate pavé diamond band that glimmers from every angle.",
+    "visual_notes": "White gold band with full diamond pavé setting, polished finish, slim profile."
+  },
+  {
+    "id": "ring-004",
+    "name": "Saphir Cocktail Ring",
+    "price": 580,
+    "category": "rings",
+    "material": "18k Yellow Gold",
+    "stone": "Ceylon Sapphire 1.8ct",
+    "image_url": "https://afjewelers.com/cdn/shop/files/a_furst-party-cocktail-ring-blue-sapphire-diamonds-18k-white-gold-A1520B41_81e82750-ed6d-459c-9028-ace1423bbcf9_250x.jpg?v=1745103373",
+    "product_url": "/pages/product-ring-4.html",
+    "description": "Oval Ceylon sapphire flanked by diamond shoulder accents in a bold four-claw setting. Deep cornflower blue. A ring that earns a second glance.",
+    "style_tags": [
+      "Statement",
+      "Classic"
+    ],
+    "occasion_tags": [
+      "Anniversary",
+      "Holiday",
+      "Engagement"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Friend (Female)"
+    ],
+    "ai_description": "A deep cornflower sapphire with diamond accents—timeless elegance with undeniable presence.",
+    "visual_notes": "Oval deep blue sapphire, white metal band, diamond side stones, classic four-claw setting."
+  },
+  {
+    "id": "ring-005",
+    "name": "Oval Dreams Ring",
+    "price": 465,
+    "category": "rings",
+    "material": "14k Yellow Gold",
+    "stone": "Oval Diamond 0.75ct",
+    "image_url": "https://i.etsystatic.com/42296554/r/il/27512c/7597161188/il_570xN.7597161188_pive.jpg",
+    "product_url": "/pages/product-ring-5.html",
+    "description": "Elongated oval diamond in a slim four-prong yellow gold setting. The oval cut flatters every hand shape. Comes with a GIA grading report.",
+    "style_tags": [
+      "Classic",
+      "Minimalist"
+    ],
+    "occasion_tags": [
+      "Engagement",
+      "Anniversary",
+      "Wedding"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Other"
+    ],
+    "ai_description": "Timeless oval diamond solitaire in warm yellow gold—effortlessly elegant.",
+    "visual_notes": "Yellow gold band, oval diamond in bezel setting, warm tone, delicate proportions"
+  },
+  {
+    "id": "ring-006",
+    "name": "Émeraude East-West",
+    "price": 695,
+    "category": "rings",
+    "material": "18k White Gold",
+    "stone": "Colombian Emerald 1.2ct",
+    "image_url": "https://mariajosejewelry.com/products/east-west-colombian-emerald-ring",
+    "product_url": "/pages/product-ring-6.html",
+    "description": "Colombian emerald set horizontally in a sleek east-west bezel. Vivid forest green against cool white gold. Unconventional and unforgettable."
+  },
+  {
+    "id": "ring-007",
+    "name": "Céleste Midi Ring",
+    "price": 78,
+    "category": "rings",
+    "material": "14k Yellow Gold",
+    "stone": "None",
+    "image_url": "https://tinyboxjewelry.com/cdn/shop/products/midi-stacker-rings-4-set-gold-946748.jpg?v=1709081718&width=2048",
+    "product_url": "/pages/product-ring-7.html",
+    "description": "Slim hammered yellow gold midi ring. Wears at the middle knuckle or as a pinky ring. The perfect low-commitment gold piece.",
+    "style_tags": [
+      "Minimalist",
+      "Modern"
+    ],
+    "occasion_tags": [
+      "Everyday",
+      "Just because"
+    ],
+    "recipient_tags": [
+      "Friend (Female)",
+      "Other"
+    ],
+    "ai_description": "Delicate hammered gold midi ring for effortless everyday elegance.",
+    "visual_notes": "Yellow gold curved band, polished finish, worn on middle finger, minimal design."
+  },
+  {
+    "id": "ring-008",
+    "name": "Torsade Twist Band",
+    "price": 255,
+    "category": "rings",
+    "material": "18k Yellow Gold",
+    "stone": "None",
+    "image_url": "https://www.emeraldladyjewelry.com/catalog/signature-collection/14k-yellow-gold-twist-rope-diamond-wedding-band-or-anniversary-band-42480/?srsltid=AfmBOoryVE6C5Px4pHUa0X2gNo3W6RzxfQRtBTeNF37gwZGWVbdA26df",
+    "product_url": "/pages/product-ring-8.html",
+    "description": "Twisted rope-pattern band in solid 18k yellow gold. Architectural yet wearable. Striking alone or stacked beside a diamond band.",
+    "style_tags": [
+      "Modern",
+      "Classic"
+    ],
+    "occasion_tags": [
+      "Everyday",
+      "Anniversary"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Husband"
+    ],
+    "ai_description": "A twisted rope band in solid gold—architectural, stackable, timeless.",
+    "visual_notes": "18k yellow gold band with twisted rope texture pattern, polished finish"
+  },
+  {
+    "id": "ring-009",
+    "name": "Rubis Bezel Ring",
+    "price": 390,
+    "category": "rings",
+    "material": "14k Rose Gold",
+    "stone": "Ruby 0.9ct",
+    "image_url": "https://www.samnsue.com/cdn/shop/files/beverly-marquise-ruby-rose-gold-1.jpg?v=1727031664&width=2048",
+    "product_url": "/pages/product-ring-9.html",
+    "description": "Pigeon-blood ruby in a smooth bezel setting on a slim rose gold band. The bezel protects the stone and gives a clean modern profile.",
+    "style_tags": [
+      "Modern",
+      "Classic"
+    ],
+    "occasion_tags": [
+      "Anniversary",
+      "Wedding",
+      "Engagement",
+      "Just because"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Friend (Female)"
+    ],
+    "ai_description": "A luminous pigeon-blood ruby in protective bezel, sleek rose gold elegance.",
+    "visual_notes": "Deep red marquise ruby, rose gold bezel setting, diamond-accented band, modern silhouette"
+  },
+  {
+    "id": "necklace-001",
+    "name": "Larme Pearl Pendant",
+    "price": 195,
+    "category": "necklaces",
+    "material": "14k Yellow Gold",
+    "stone": "Freshwater Pearl",
+    "image_url": "https://diamondtreats.co.uk/pub/media/catalog/product/g/1/g1_pk_wither7_copy2.jpg",
+    "product_url": "/pages/product-necklace-1.html",
+    "description": "Single freshwater pearl teardrop pendant on a delicate 16-inch cable chain with a 1-inch extender. Rose overtone. Classic and effortless.",
+    "style_tags": [
+      "Classic",
+      "Dainty",
+      "Romantic"
+    ],
+    "occasion_tags": [
+      "Everyday",
+      "Wedding",
+      "Anniversary",
+      "Just because"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Mom",
+      "Friend (Female)"
+    ],
+    "ai_description": "Luminous freshwater pearl pendant on a delicate gold chain—timeless elegance.",
+    "visual_notes": "Yellow gold cable chain, cream pearl with rose overtone, small diamond accent, worn at collarbone."
+  },
+  {
+    "id": "necklace-002",
+    "name": "Étoile Collar Necklace",
+    "price": 420,
+    "category": "necklaces",
+    "material": "18k Yellow Gold",
+    "stone": "Sapphire 1.2ct",
+    "image_url": "https://www.aquae-jewels.com/wp-content/uploads/2025/07/Choker-Round-Cuban-SAPPHIRE-Y.jpg",
+    "product_url": "/pages/product-necklace-2.html",
+    "description": "Sapphire-centred collar with geometric gold links. Sits close to the neck at 15 inches. Makes a room stop."
+  },
+  {
+    "id": "necklace-003",
+    "name": "Fil d'Or Chain",
+    "price": 285,
+    "category": "necklaces",
+    "material": "14k Yellow Gold",
+    "stone": "None",
+    "image_url": "https://www.kay.com/productimages/processed/V-715888703_0_800.jpg?pristine=true",
+    "product_url": "/pages/product-necklace-3.html",
+    "description": "Fine 18-inch cable chain in solid 14k gold. The definitive everyday necklace — wears alone or as a layering base. Spring ring clasp."
+  },
+  {
+    "id": "necklace-004",
+    "name": "Couche Layering Set",
+    "price": 340,
+    "category": "necklaces",
+    "material": "14k Gold",
+    "stone": "None",
+    "image_url": "https://i.ebayimg.com/images/g/K2sAAOSwH79lVaNu/s-l1200.jpg",
+    "product_url": "/pages/product-necklace-4.html",
+    "description": "Set of 3 necklaces at 16 inches 18 inches and 20 inches. A fine chain a bar pendant and a small coin pendant. Designed to layer together or wear separately.",
+    "style_tags": [
+      "Minimalist",
+      "Modern",
+      "Dainty"
+    ],
+    "occasion_tags": [
+      "Everyday",
+      "Just because",
+      "Birthday"
+    ],
+    "recipient_tags": [
+      "Friend (Female)",
+      "Mom",
+      "Wife"
+    ],
+    "ai_description": "Versatile gold layering set—wear together or mix and match with confidence.",
+    "visual_notes": "Three delicate 14k gold chains with pearl accents and small coin pendant; warm gold tone."
+  },
+  {
+    "id": "necklace-005",
+    "name": "Lune Crescent Pendant",
+    "price": 155,
+    "category": "necklaces",
+    "material": "18k White Gold",
+    "stone": "Diamond pavé 0.15ct",
+    "image_url": "https://carterevejewelry.com/cdn/shop/files/Carter-Eve-060723_-Pendant_WG.jpg?v=1751337107",
+    "product_url": "/pages/product-necklace-5.html",
+    "description": "Crescent moon pendant paved with diamonds on a delicate white gold chain. 16 inches with a 2-inch extender. A quiet symbol of intuition.",
+    "style_tags": [
+      "Dainty",
+      "Modern",
+      "Romantic"
+    ],
+    "occasion_tags": [
+      "Birthday",
+      "Just because",
+      "Holiday"
+    ],
+    "recipient_tags": [
+      "Mom",
+      "Friend (Female)"
+    ],
+    "ai_description": "Diamond-pavé crescent moon whispers intuition and quiet celestial grace.",
+    "visual_notes": "White gold crescent pendant with diamond pavé accents, delicate chain, refined minimalist silhouette."
+  },
+  {
+    "id": "necklace-006",
+    "name": "Arc Statement Collar",
+    "price": 560,
+    "category": "necklaces",
+    "material": "18k Gold",
+    "stone": "None",
+    "image_url": "https://m.media-amazon.com/images/I/71NdzhkjarL._AC_UY1000_.jpg",
+    "product_url": "/pages/product-necklace-6.html",
+    "description": "Sculptural open-collar necklace in 18k gold. A single arcing form that sits at the collarbone. No clasp — slides on over the head. Wearable sculpture.",
+    "style_tags": [
+      "Modern",
+      "Statement"
+    ],
+    "occasion_tags": [
+      "Everyday",
+      "Just because"
+    ],
+    "recipient_tags": [
+      "Friend (Female)",
+      "Other"
+    ],
+    "ai_description": "Sculptural gold collar that curves elegantly at the collarbone—wearable art.",
+    "visual_notes": "Polished gold arc necklace, open-ended design, sits flush at collarbone, minimalist silhouette."
+  },
+  {
+    "id": "necklace-007",
+    "name": "Goutte Diamond Pendant",
+    "price": 310,
+    "category": "necklaces",
+    "material": "14k White Gold",
+    "stone": "Pear Diamond 0.4ct",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8rU4Ol06iCkS6diGO6-LkBTqTuhNB4RnW7A&s",
+    "product_url": "/pages/product-necklace-7.html",
+    "description": "Pear-cut diamond drop pendant in a minimal white gold bezel. 18-inch chain. The pear shape gives movement and a long flattering line.",
+    "style_tags": [
+      "Minimalist",
+      "Classic",
+      "Dainty"
+    ],
+    "occasion_tags": [
+      "Anniversary",
+      "Everyday",
+      "Just because"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Mom",
+      "Friend (Female)"
+    ],
+    "ai_description": "A delicate pear diamond suspended in white gold—timeless elegance in miniature.",
+    "visual_notes": "White gold bezel setting, pear-cut diamond, fine chain, pendant hangs centered on dark background."
+  },
+  {
+    "id": "necklace-008",
+    "name": "Maillon Link Chain",
+    "price": 380,
+    "category": "necklaces",
+    "material": "18k Gold",
+    "stone": "None",
+    "image_url": "https://www.abbottlyon.com/cdn/shop/files/OvalLinkChainNecklaceGold.jpg?crop=center&height=1000&v=1755776710&width=1000",
+    "product_url": "/pages/product-necklace-8.html",
+    "description": "Bold oval link chain in 18k gold. 16 inches with a toggle clasp. Chunky enough to wear alone as a statement — refined enough to layer.",
+    "style_tags": [
+      "Modern",
+      "Statement"
+    ],
+    "occasion_tags": [
+      "Everyday",
+      "Just because"
+    ],
+    "recipient_tags": [
+      "Friend (Female)",
+      "Wife"
+    ],
+    "ai_description": "Bold gold chain that anchors any look—wear solo or layer with ease.",
+    "visual_notes": "Yellow gold oval link chain, chunky polished links, toggle clasp, worn at collarbone."
+  },
+  {
+    "id": "necklace-009",
+    "name": "Étoile Star Charm",
+    "price": 128,
+    "category": "necklaces",
+    "material": "14k Gold",
+    "stone": "Diamond 0.1ct",
+    "image_url": "https://i.etsystatic.com/7003748/r/il/457082/6371838699/il_fullxfull.6371838699_arod.jpg",
+    "product_url": "/pages/product-necklace-9.html",
+    "description": "Five-pointed diamond star charm on a fine gold chain. 16 inches. A subtle everyday sparkle that catches the light as you move.",
+    "style_tags": [
+      "Minimalist",
+      "Dainty"
+    ],
+    "occasion_tags": [
+      "Everyday",
+      "Just because",
+      "Birthday"
+    ],
+    "recipient_tags": [
+      "Friend (Female)",
+      "Mom"
+    ],
+    "ai_description": "Delicate diamond star charm for everyday sparkle and understated elegance.",
+    "visual_notes": "Small gold five-pointed star pendant on fine chain, worn at collarbone, bright reflective diamond."
+  },
+  {
+    "id": "earring-001",
+    "name": "Goutte Drop Earrings",
+    "price": 158,
+    "category": "earrings",
+    "material": "14k Yellow Gold",
+    "stone": "Emerald + Diamond",
+    "image_url": "https://ivyandrose.com/cdn/shop/files/8c5befea446559606a23708e6cdc6b92_cd524d74-7cde-41e5-a8e1-dc8834937f04.jpg?v=1765583882",
+    "product_url": "/pages/product-earring-1.html",
+    "description": "Emerald and diamond drop earrings with an organic handcrafted silhouette. Movement when worn. Butterfly back fitting. 32mm drop.",
+    "style_tags": [
+      "Classic",
+      "Romantic"
+    ],
+    "occasion_tags": [
+      "Anniversary",
+      "Wedding",
+      "Everyday"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Mom",
+      "Friend (Female)"
+    ],
+    "ai_description": "Elegant emerald drops with diamond accents—timeless luxury with gentle movement.",
+    "visual_notes": "Yellow gold hexagonal studs with oval emerald drops, diamond details, delicate wires."
+  },
+  {
+    "id": "earring-002",
+    "name": "Perle Freshwater Studs",
+    "price": 95,
+    "category": "earrings",
+    "material": "14k Gold",
+    "stone": "Freshwater Pearl 7mm",
+    "image_url": "https://www.tilojewelry.com/cdn/shop/files/AI_707d6570-e73a-4777-90d0-cbcafd870038.png?v=1773178806&width=1500",
+    "product_url": "/pages/product-earring-2.html",
+    "description": "7mm freshwater pearl studs on a secure butterfly back. The earring everyone reaches for first. Rose overtone. Classic and universally flattering."
+  },
+  {
+    "id": "earring-003",
+    "name": "Arc Sculptural Hoops",
+    "price": 178,
+    "category": "earrings",
+    "material": "18k Gold",
+    "stone": "None",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/5e191ad80896682b6acb0abb/1641621805044-Y7ECBIJJDO2ZSKYAJ6B4/GoldEar_1_5.jpeg?format=1000w",
+    "product_url": "/pages/product-earring-3.html",
+    "description": "30mm open arc hoops with a slightly irregular hand-formed edge. Modern sculptural silhouette. Post and butterfly fitting.",
+    "style_tags": [
+      "Modern",
+      "Statement"
+    ],
+    "occasion_tags": [
+      "Everyday",
+      "Just because"
+    ],
+    "recipient_tags": [
+      "Friend (Female)",
+      "Friend (Male)"
+    ],
+    "ai_description": "Bold sculptural hoops with an organic, hand-formed arc that catches light beautifully.",
+    "visual_notes": "18k gold hoops with polished finish, curved sculptural form, mid-size scale, warm golden tone"
+  },
+  {
+    "id": "earring-004",
+    "name": "Diamant Stud Earrings",
+    "price": 245,
+    "category": "earrings",
+    "material": "18k White Gold",
+    "stone": "Diamond 0.3ct each",
+    "image_url": "https://zoom.jewelryimages.net/edge/enhancery/images/edge/150-01540.jpg",
+    "product_url": "/pages/product-earring-4.html",
+    "description": "Round brilliant diamond studs 0.3ct each in a four-prong 18k white gold setting. The non-negotiable jewelry staple. GIA certified.",
+    "style_tags": [
+      "Classic",
+      "Minimalist"
+    ],
+    "occasion_tags": [
+      "Wedding",
+      "Anniversary",
+      "Everyday",
+      "Graduation"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Mom",
+      "Friend (Female)"
+    ],
+    "ai_description": "Timeless round diamond studs—the jewelry essential that works everywhere.",
+    "visual_notes": "Round brilliant diamonds in four-prong white gold settings, bright sparkle, traditional stud profile."
+  },
+  {
+    "id": "earring-005",
+    "name": "Cascade Long Drops",
+    "price": 220,
+    "category": "earrings",
+    "material": "14k Rose Gold",
+    "stone": "Ruby + Champagne Diamond",
+    "image_url": "https://i.vimeocdn.com/video/1677420031-70bccb44570ec9faef6ff251c3ef19c8ba314b2dc9563d4b90e1c39db7e40ada-d?region=us",
+    "product_url": "/pages/product-earring-5.html",
+    "description": "Ruby and champagne diamond cascade drops in rose gold. Three-tier articulated design with 55mm drop. For when you want to be noticed.",
+    "style_tags": [
+      "Statement",
+      "Modern",
+      "Romantic"
+    ],
+    "occasion_tags": [
+      "Anniversary",
+      "Holiday",
+      "Promotion",
+      "Just because"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Friend (Female)"
+    ],
+    "ai_description": "Cascading diamonds in rose gold—bold drops designed to turn heads.",
+    "visual_notes": "Rose gold metal with three graduating round brilliant diamonds, articulated drop design, approximately 55mm length."
+  },
+  {
+    "id": "earring-006",
+    "name": "Liane Ear Climbers",
+    "price": 192,
+    "category": "earrings",
+    "material": "14k Gold",
+    "stone": "Diamond pavé",
+    "image_url": "https://cdn.shopify.com/s/files/1/0631/8568/2616/files/0_Pave_CC_81DiamondClimber_earrings_yg_hero_Comp_new_cbcbce63-7535-4596-8375-4de5d9f1c68b.png?v=1759427723",
+    "product_url": "/pages/product-earring-6.html",
+    "description": "Vine-shaped ear climbers that crawl up the lobe with pavé diamonds. Modern and unexpected. Single post fitting."
+  },
+  {
+    "id": "earring-007",
+    "name": "Cercle Thin Hoops",
+    "price": 115,
+    "category": "earrings",
+    "material": "14k Gold",
+    "stone": "None",
+    "image_url": "https://i.etsystatic.com/18023297/r/il/d626d3/6491653980/il_1080xN.6491653980_or14.jpg",
+    "product_url": "/pages/product-earring-7.html",
+    "description": "20mm thin hoop earrings in 14k yellow gold. 1mm gauge wire. The everyday hoop that looks expensive and costs less than dinner.",
+    "style_tags": [
+      "Minimalist",
+      "Classic"
+    ],
+    "occasion_tags": [
+      "Everyday",
+      "Just because",
+      "Birthday"
+    ],
+    "recipient_tags": [
+      "Friend (Female)",
+      "Mom",
+      "Wife"
+    ],
+    "ai_description": "Delicate gold hoops that punch above their price point for everyday elegance.",
+    "visual_notes": "Polished yellow gold thin hoops, 20mm diameter, worn on earlobe, bright finish."
+  },
+  {
+    "id": "earring-008",
+    "name": "Lustre Chandelier Drops",
+    "price": 445,
+    "category": "earrings",
+    "material": "18k Gold",
+    "stone": "Blue Sapphire",
+    "image_url": "https://us.marcobicego.com/cdn/shop/files/paradise-18k-yellow-gold-mixed-topaz-five-strand-chandelier-earrings-ob1765-mb-tp01-y-02-46331269677338_2048x.jpg?v=1725985793",
+    "product_url": "/pages/product-earring-8.html",
+    "description": "Multi-strand chandelier earrings with blue sapphires cascading through 18k gold links. 70mm drop. For the woman who dresses up with intention.",
+    "style_tags": [
+      "Statement",
+      "Romantic"
+    ],
+    "occasion_tags": [
+      "Anniversary",
+      "Holiday",
+      "Wedding"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Friend (Female)"
+    ],
+    "ai_description": "Cascading sapphires and gold in chandelier drops for the intentional dresser.",
+    "visual_notes": "18k gold with blue and light blue sapphire beads, multi-strand chandelier design, 70mm drop length."
+  },
+  {
+    "id": "earring-009",
+    "name": "Opale Bezel Studs",
+    "price": 138,
+    "category": "earrings",
+    "material": "14k Yellow Gold",
+    "stone": "Australian Opal 6mm",
+    "image_url": "https://i.etsystatic.com/5121484/r/il/024660/508693575/il_570xN.508693575_bx6a.jpg",
+    "product_url": "/pages/product-earring-9.html",
+    "description": "Australian opal studs in a smooth gold bezel setting. Each stone is unique — shifting fire of pink blue and green. Butterfly back.",
+    "style_tags": [
+      "Classic",
+      "Dainty"
+    ],
+    "occasion_tags": [
+      "Everyday",
+      "Birthday",
+      "Just because"
+    ],
+    "recipient_tags": [
+      "Mom",
+      "Friend (Female)"
+    ],
+    "ai_description": "Luminous opal studs with shifting fire in warm gold bezels.",
+    "visual_notes": "Two round opal studs in 14k gold bezels, milky iridescent play-of-color, small scale."
+  },
+  {
+    "id": "bracelet-001",
+    "name": "Ondine Hammered Bangle",
+    "price": 89,
+    "category": "bracelets",
+    "material": "Sterling Silver",
+    "stone": "None",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ1k1jeO0mYY2qkIE4BpGmzo5jbgqx7H6VCA&s",
+    "product_url": "/pages/product-bracelet-1.html",
+    "description": "Hand-hammered sterling silver bangle with an organic slightly irregular surface texture. Slips over the hand. Earthy and tactile.",
+    "style_tags": [
+      "Modern",
+      "Bohemian"
+    ],
+    "occasion_tags": [
+      "Everyday",
+      "Just because"
+    ],
+    "recipient_tags": [
+      "Friend (Female)",
+      "Friend (Male)",
+      "Other"
+    ],
+    "ai_description": "Hand-hammered sterling silver bangle with an organic, tactile surface texture.",
+    "visual_notes": "Polished silver bangle with hammered texture, organic finish, medium weight appearance."
+  },
+  {
+    "id": "bracelet-002",
+    "name": "Chaîne Delicate Bracelet",
+    "price": 145,
+    "category": "bracelets",
+    "material": "14k Gold",
+    "stone": "None",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtOGSmlDYWzjkAj-9HxQi6g11RzJnYmPRuwg&s",
+    "product_url": "/pages/product-bracelet-2.html",
+    "description": "Slim cable chain bracelet in 14k gold. Adjustable from 6.5 to 7.5 inches with a lobster clasp. Barely-there elegance that layers with anything."
+  },
+  {
+    "id": "bracelet-003",
+    "name": "Gemme Tennis Bracelet",
+    "price": 390,
+    "category": "bracelets",
+    "material": "18k White Gold",
+    "stone": "Diamond 1.5ct total",
+    "image_url": "https://i.etsystatic.com/22197967/r/il/32100f/5478357654/il_fullxfull.5478357654_6t4g.jpg",
+    "product_url": "/pages/product-bracelet-3.html",
+    "description": "Classic diamond tennis bracelet with 1.5ct total weight in a four-prong setting. Box clasp with safety. 7 inches. The forever piece.",
+    "style_tags": [
+      "Classic",
+      "Dainty"
+    ],
+    "occasion_tags": [
+      "Anniversary",
+      "Wedding",
+      "Everyday",
+      "Just because"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Mom",
+      "Friend (Female)"
+    ],
+    "ai_description": "Timeless diamond tennis bracelet—the essential sparkle for every wrist.",
+    "visual_notes": "White gold bracelet with round diamonds in four-prong settings, delicate width, bright sparkle."
+  },
+  {
+    "id": "bracelet-004",
+    "name": "Forme Sculptural Cuff",
+    "price": 480,
+    "category": "bracelets",
+    "material": "18k Gold",
+    "stone": "None",
+    "image_url": "https://i.etsystatic.com/58458878/r/il/833c2c/7590903165/il_340x270.7590903165_jyo7.jpg",
+    "product_url": "/pages/product-bracelet-4.html",
+    "description": "Wide open cuff in 18k gold with a gently hammered surface. Wears alone as a complete statement. Adjustable opening for most wrist sizes.",
+    "style_tags": [
+      "Modern",
+      "Statement",
+      "Minimalist"
+    ],
+    "occasion_tags": [
+      "Everyday",
+      "Anniversary",
+      "Just because"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Friend (Female)",
+      "Mom"
+    ],
+    "ai_description": "A sculptural gold cuff that whispers elegance with every gesture.",
+    "visual_notes": "Wide 18k gold cuff with hammered texture, polished finish, adjustable open design."
+  },
+  {
+    "id": "bracelet-005",
+    "name": "Trio Stacking Bangles",
+    "price": 210,
+    "category": "bracelets",
+    "material": "14k Gold",
+    "stone": "None",
+    "image_url": "https://assayjewelers.com/cdn/shop/files/Tri-Color-Interlocking-Bangle-in-18k-White-Rose-and-Yellow-Gold-Bangles-2_2048x.jpg?v=1747309840",
+    "product_url": "/pages/product-bracelet-5.html",
+    "description": "Set of 3 bangles in yellow gold rose gold and white gold. Slim 2mm profile each. Designed to stack together for a mixed metal moment.",
+    "style_tags": [
+      "Modern",
+      "Minimalist"
+    ],
+    "occasion_tags": [
+      "Everyday",
+      "Anniversary",
+      "Birthday"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Friend (Female)",
+      "Mom"
+    ],
+    "ai_description": "Three slim mixed-metal bangles that layer beautifully for effortless elegance.",
+    "visual_notes": "Three polished bangles in yellow, white, and rose gold; slim 2mm profile; high shine finish."
+  },
+  {
+    "id": "bracelet-006",
+    "name": "Maille Link Bracelet",
+    "price": 265,
+    "category": "bracelets",
+    "material": "18k Gold",
+    "stone": "None",
+    "image_url": "https://i.etsystatic.com/7969966/r/il/098757/7215958576/il_570xN.7215958576_1dc9.jpg",
+    "product_url": "/pages/product-bracelet-6.html",
+    "description": "Bold oval link bracelet in 18k gold. Toggle clasp. 7 inches. The chunkier sibling of the chain bracelet. Wears alone or with the tennis.",
+    "style_tags": [
+      "Bold",
+      "Modern"
+    ],
+    "occasion_tags": [
+      "Everyday",
+      "Anniversary"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Friend (Female)"
+    ],
+    "ai_description": "A substantial gold link bracelet with toggle clasp—bold enough to wear solo.",
+    "visual_notes": "18k gold chunky oval links, toggle bar clasp, polished finish, substantial weight."
+  },
+  {
+    "id": "bracelet-007",
+    "name": "Couleur Sapphire Tennis",
+    "price": 520,
+    "category": "bracelets",
+    "material": "14k Gold",
+    "stone": "Blue Sapphire",
+    "image_url": "https://cavaliergastown.com/cdn/shop/files/NicoleRobertsonPhoto-01437.jpg?v=1710960426&width=1080",
+    "product_url": "/pages/product-bracelet-7.html",
+    "description": "Blue sapphire tennis bracelet in 14k gold. 7 inches with a box clasp and safety. Alternating round sapphires in a continuous line of deep blue.",
+    "style_tags": [
+      "Classic",
+      "Statement"
+    ],
+    "occasion_tags": [
+      "Anniversary",
+      "Wedding",
+      "Everyday"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Mom",
+      "Friend (Female)"
+    ],
+    "ai_description": "Timeless sapphire tennis bracelet: deep blue stones in gleaming 14k gold.",
+    "visual_notes": "Two gold tennis bracelets with alternating round blue sapphires, worn on wrist, bright polished finish."
+  },
+  {
+    "id": "bracelet-008",
+    "name": "Torsade Twisted Bangle",
+    "price": 168,
+    "category": "bracelets",
+    "material": "14k Rose Gold",
+    "stone": "None",
+    "image_url": "https://ferkosfinejewelry.com/cdn/shop/files/preview_images/967416817aaa416a863147b86bc5546a.thumbnail.0000000000_1024x1024.jpg?v=1732221400",
+    "product_url": "/pages/product-bracelet-8.html",
+    "description": "Twisted rope-pattern bangle in 14k rose gold. Rigid with a hinged opening. The texture catches the light differently from every angle.",
+    "style_tags": [
+      "Classic",
+      "Modern"
+    ],
+    "occasion_tags": [
+      "Everyday",
+      "Anniversary",
+      "Just because"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Friend (Female)"
+    ],
+    "ai_description": "Elegant rose gold twisted bangle with dynamic light-catching texture and timeless appeal.",
+    "visual_notes": "14k rose gold twisted rope bangle, polished finish, worn on wrist, medium-weight appearance"
+  },
+  {
+    "id": "bracelet-009",
+    "name": "Éclat Pavé Cuff",
+    "price": 620,
+    "category": "bracelets",
+    "material": "18k White Gold",
+    "stone": "Diamond pavé 0.8ct total",
+    "image_url": "https://www.christinaaddisonjewelry.com/cdn/shop/products/4164941_master_large.jpeg?v=1523984585",
+    "product_url": "/pages/product-bracelet-9.html",
+    "description": "Wide pavé diamond cuff in 18k white gold. 0.8ct total diamond weight set across the full surface. The most indulgent piece in the collection.",
+    "style_tags": [
+      "Statement",
+      "Classic"
+    ],
+    "occasion_tags": [
+      "Anniversary",
+      "Wedding",
+      "Promotion"
+    ],
+    "recipient_tags": [
+      "Wife",
+      "Mom",
+      "Friend (Female)"
+    ],
+    "ai_description": "A luxurious white gold cuff ablaze with pavé diamonds—pure indulgence.",
+    "visual_notes": "White gold bangle, full pavé diamond coverage, polished high-shine finish, substantial width"
+  }
+]

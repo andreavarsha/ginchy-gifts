@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rings — Lumière Jewels</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<style>
+@keyframes fadeUp { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
+.product-card { animation: fadeUp 0.5s ease both; }
+.product-card:nth-child(1){animation-delay:0.05s}.product-card:nth-child(2){animation-delay:0.1s}.product-card:nth-child(3){animation-delay:0.15s}
+.product-card:nth-child(4){animation-delay:0.2s}.product-card:nth-child(5){animation-delay:0.25s}.product-card:nth-child(6){animation-delay:0.3s}
+.product-card:nth-child(7){animation-delay:0.35s}.product-card:nth-child(8){animation-delay:0.4s}.product-card:nth-child(9){animation-delay:0.45s}
+</style>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<div class="page-hero">
+  <div class="page-hero-left">
+    <p class="page-eyebrow">Fine Jewelry · Lumière</p>
+    <h1 class="page-title">Rings</h1>
+    <p class="page-subtitle">From delicate stacking bands to bold solitaires — each ring is cast in solid 14k or 18k gold and set with ethically sourced stones.</p>
+  </div>
+  <span class="page-count">9 pieces</span>
+</div>
+
+<div class="filter-bar">
+  <div class="filter-pills">
+    <button class="pill active" onclick="filterProducts('all',this)">All</button>
+    <button class="pill" onclick="filterProducts('solitaire',this)">Solitaire</button>
+    <button class="pill" onclick="filterProducts('stacking',this)">Stacking</button>
+    <button class="pill" onclick="filterProducts('gemstone',this)">Gemstone</button>
+    <button class="pill" onclick="filterProducts('band',this)">Bands</button>
+  </div>
+  <select class="sort-select">
+    <option>Sort: Featured</option>
+    <option>Price: Low to High</option>
+    <option>Price: High to Low</option>
+    <option>Newest</option>
+  </select>
+</div>
+
+<section class="grid-section">
+  <div class="products-grid" id="product-grid">
+
+    <a class="product-card" href="product-ring-1.html" data-category="solitaire">
+      <div class="prod-img">
+        <span class="prod-badge new">New</span>
+        <div class="prod-wishlist">♡</div>
+        <img src="https://tse4.mm.bing.net/th/id/OIP.2kBjMbq7k7UJaQPFAsnadAHaHa?rs=1&amp;pid=ImgDetMain&amp;o=7&amp;rm=3" alt="Soleil Solitaire Ring" loading="lazy">
+      </div>
+      <p class="prod-meta">Ring · 18k Yellow Gold</p>
+      <p class="prod-name">Soleil Solitaire Ring</p>
+      <p class="prod-price"><strong>$340</strong> · Diamond 0.5ct</p>
+    </a>
+
+    <a class="product-card" href="product-ring-2.html" data-category="stacking">
+      <div class="prod-img">
+        <span class="prod-badge">Bestseller</span>
+        <div class="prod-wishlist">♡</div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTPUurKJlhg8b2TqV_atvxr6GcxDGKFLxiNw&amp;s" alt="Pétale Stacking Set" loading="lazy">
+      </div>
+      <p class="prod-meta">Ring Set · 14k Rose Gold</p>
+      <p class="prod-name">Pétale Stacking Set</p>
+      <p class="prod-price"><strong>$124</strong> · Set of 3 slim bands</p>
+    </a>
+
+    <a class="product-card" href="product-ring-3.html" data-category="band">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLq9IJ5-2yXQsRjbZ0jsB2tnpUOyOpwkb_XQ&amp;s" alt="Lumière Pavé Band" loading="lazy">
+      </div>
+      <p class="prod-meta">Band · 18k White Gold</p>
+      <p class="prod-name">Lumière Pavé Band</p>
+      <p class="prod-price"><strong>$210</strong> · Diamond pavé 0.2ct</p>
+    </a>
+
+    <a class="product-card" href="product-ring-4.html" data-category="gemstone">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://afjewelers.com/cdn/shop/files/a_furst-party-cocktail-ring-blue-sapphire-diamonds-18k-white-gold-A1520B41_81e82750-ed6d-459c-9028-ace1423bbcf9_250x.jpg?v=1745103373" alt="Saphir Cocktail Ring" loading="lazy">
+      </div>
+      <p class="prod-meta">Ring · 18k Yellow Gold</p>
+      <p class="prod-name">Saphir Cocktail Ring</p>
+      <p class="prod-price"><strong>$580</strong> · Ceylon Sapphire 1.8ct</p>
+    </a>
+
+    <a class="product-card" href="product-ring-5.html" data-category="solitaire">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://i.etsystatic.com/42296554/r/il/27512c/7597161188/il_570xN.7597161188_pive.jpg" alt="Oval Dreams Ring" loading="lazy">
+      </div>
+      <p class="prod-meta">Ring · 14k Yellow Gold</p>
+      <p class="prod-name">Oval Dreams Ring</p>
+      <p class="prod-price"><strong>$465</strong> · Oval Diamond 0.75ct</p>
+    </a>
+
+    <a class="product-card" href="product-ring-6.html" data-category="gemstone">
+      <div class="prod-img">
+        <span class="prod-badge new">New</span>
+        <div class="prod-wishlist">♡</div>
+        <img src="https://mariajosejewelry.com/products/east-west-colombian-emerald-ring" alt="Émeraude East-West" loading="lazy">
+      </div>
+      <p class="prod-meta">Ring · 18k White Gold</p>
+      <p class="prod-name">Émeraude East-West</p>
+      <p class="prod-price"><strong>$695</strong> · Colombian Emerald 1.2ct</p>
+    </a>
+
+    <a class="product-card" href="product-ring-7.html" data-category="stacking">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://tinyboxjewelry.com/cdn/shop/products/midi-stacker-rings-4-set-gold-946748.jpg?v=1709081718&amp;width=2048" alt="Céleste Midi Ring" loading="lazy">
+      </div>
+      <p class="prod-meta">Stacking · 14k Yellow Gold</p>
+      <p class="prod-name">Céleste Midi Ring</p>
+      <p class="prod-price"><strong>$78</strong> · Hammered midi band</p>
+    </a>
+
+    <a class="product-card" href="product-ring-8.html" data-category="band">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://www.emeraldladyjewelry.com/catalog/signature-collection/14k-yellow-gold-twist-rope-diamond-wedding-band-or-anniversary-band-42480/?srsltid=AfmBOoryVE6C5Px4pHUa0X2gNo3W6RzxfQRtBTeNF37gwZGWVbdA26df" alt="Torsade Twist Band" loading="lazy">
+      </div>
+      <p class="prod-meta">Band · 18k Yellow Gold</p>
+      <p class="prod-name">Torsade Twist Band</p>
+      <p class="prod-price"><strong>$255</strong> · Twisted rope pattern</p>
+    </a>
+
+    <a class="product-card" href="product-ring-9.html" data-category="gemstone">
+      <div class="prod-img">
+        <span class="prod-badge">Low stock</span>
+        <div class="prod-wishlist">♡</div>
+        <img src="https://www.samnsue.com/cdn/shop/files/beverly-marquise-ruby-rose-gold-1.jpg?v=1727031664&amp;width=2048" alt="Rubis Bezel Ring" loading="lazy">
+      </div>
+      <p class="prod-meta">Ring · 14k Rose Gold</p>
+      <p class="prod-name">Rubis Bezel Ring</p>
+      <p class="prod-price"><strong>$390</strong> · Ruby 0.9ct</p>
+    </a>
+
+  </div>
+</section>
+
+<div class="finder-float">
+  <button class="finder-float-btn" onclick="GG.open()">
+    <span class="gift-icon">🎁</span> Find the Perfect Gift
+  </button>
+</div>
+
+<div id="finder-placeholder"></div>
+<div id="footer-placeholder"></div>
+
+
+<script src="../js/components.js"></script>
+<script>
+  document.getElementById('nav-placeholder').innerHTML = renderNav('rings');
+  document.getElementById('finder-placeholder').innerHTML = renderFinderModal();
+  document.getElementById('footer-placeholder').innerHTML = renderFooter();
+
+  function filterProducts(cat, btn) {
+    document.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.product-card').forEach(card => {
+      card.style.display = (cat === 'all' || card.dataset.category === cat) ? 'block' : 'none';
+    });
+  }
+</script>
+<script src="../js/ginchy-widget.js"></script>
+</body>
+</html>

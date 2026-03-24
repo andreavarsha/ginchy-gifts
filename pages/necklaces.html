@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Necklaces — Lumière Jewels</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<style>
+@keyframes fadeUp { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
+.product-card { animation: fadeUp 0.5s ease both; }
+.product-card:nth-child(1){animation-delay:0.05s}.product-card:nth-child(2){animation-delay:0.1s}.product-card:nth-child(3){animation-delay:0.15s}
+.product-card:nth-child(4){animation-delay:0.2s}.product-card:nth-child(5){animation-delay:0.25s}.product-card:nth-child(6){animation-delay:0.3s}
+.product-card:nth-child(7){animation-delay:0.35s}.product-card:nth-child(8){animation-delay:0.4s}.product-card:nth-child(9){animation-delay:0.45s}
+</style>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<div class="page-hero">
+  <div class="page-hero-left">
+    <p class="page-eyebrow">Fine Jewelry · Lumière</p>
+    <h1 class="page-title">Necklaces</h1>
+    <p class="page-subtitle">Delicate chains, bold collars, and pendant necklaces for every neckline. Each piece handcrafted in solid gold.</p>
+  </div>
+  <span class="page-count">9 pieces</span>
+</div>
+
+<div class="filter-bar">
+  <div class="filter-pills">
+    <button class="pill active" onclick="filterProducts('all',this)">All</button>
+    <button class="pill" onclick="filterProducts('pendant',this)">Pendant</button>
+    <button class="pill" onclick="filterProducts('chain',this)">Chains</button>
+    <button class="pill" onclick="filterProducts('collar',this)">Collars</button>
+    <button class="pill" onclick="filterProducts('layering',this)">Layering</button>
+  </div>
+  <select class="sort-select">
+    <option>Sort: Featured</option>
+    <option>Price: Low to High</option>
+    <option>Price: High to Low</option>
+    <option>Newest</option>
+  </select>
+</div>
+
+<section class="grid-section">
+  <div class="products-grid" id="product-grid">
+
+    <a class="product-card" href="product-necklace-1.html" data-category="pendant">
+      <div class="prod-img">
+        <span class="prod-badge">Bestseller</span>
+        <div class="prod-wishlist">♡</div>
+        <img src="https://diamondtreats.co.uk/pub/media/catalog/product/g/1/g1_pk_wither7_copy2.jpg" alt="Larme Pearl Pendant" loading="lazy">
+      </div>
+      <p class="prod-meta">Pendant · 14k Yellow Gold</p>
+      <p class="prod-name">Larme Pearl Pendant</p>
+      <p class="prod-price"><strong>$195</strong> · Freshwater Pearl</p>
+    </a>
+
+    <a class="product-card" href="product-necklace-2.html" data-category="collar">
+      <div class="prod-img">
+        <span class="prod-badge new">New</span>
+        <div class="prod-wishlist">♡</div>
+        <img src="https://www.aquae-jewels.com/wp-content/uploads/2025/07/Choker-Round-Cuban-SAPPHIRE-Y.jpg" alt="Étoile Collar Necklace" loading="lazy">
+      </div>
+      <p class="prod-meta">Collar · 18k Yellow Gold</p>
+      <p class="prod-name">Étoile Collar Necklace</p>
+      <p class="prod-price"><strong>$420</strong> · Sapphire 1.2ct</p>
+    </a>
+
+    <a class="product-card" href="product-necklace-3.html" data-category="chain">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://www.kay.com/productimages/processed/V-715888703_0_800.jpg?pristine=true" alt="Fil d'Or Chain" loading="lazy">
+      </div>
+      <p class="prod-meta">Chain · 14k Yellow Gold</p>
+      <p class="prod-name">Fil d'Or Chain</p>
+      <p class="prod-price"><strong>$285</strong> · 18-inch cable chain</p>
+    </a>
+
+    <a class="product-card" href="product-necklace-4.html" data-category="layering">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://i.ebayimg.com/images/g/K2sAAOSwH79lVaNu/s-l1200.jpg" alt="Couche Layering Set" loading="lazy">
+      </div>
+      <p class="prod-meta">Set · 14k Gold</p>
+      <p class="prod-name">Couche Layering Set</p>
+      <p class="prod-price"><strong>$340</strong> · 3 necklaces 16&quot;–20&quot;</p>
+    </a>
+
+    <a class="product-card" href="product-necklace-5.html" data-category="pendant">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://carterevejewelry.com/cdn/shop/files/Carter-Eve-060723_-Pendant_WG.jpg?v=1751337107" alt="Lune Crescent Pendant" loading="lazy">
+      </div>
+      <p class="prod-meta">Pendant · 18k White Gold</p>
+      <p class="prod-name">Lune Crescent Pendant</p>
+      <p class="prod-price"><strong>$155</strong> · Diamond pavé 0.15ct</p>
+    </a>
+
+    <a class="product-card" href="product-necklace-6.html" data-category="collar">
+      <div class="prod-img">
+        <span class="prod-badge new">New</span>
+        <div class="prod-wishlist">♡</div>
+        <img src="https://m.media-amazon.com/images/I/71NdzhkjarL._AC_UY1000_.jpg" alt="Arc Statement Collar" loading="lazy">
+      </div>
+      <p class="prod-meta">Collar · 18k Gold</p>
+      <p class="prod-name">Arc Statement Collar</p>
+      <p class="prod-price"><strong>$560</strong> · Sculptural open collar</p>
+    </a>
+
+    <a class="product-card" href="product-necklace-7.html" data-category="pendant">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8rU4Ol06iCkS6diGO6-LkBTqTuhNB4RnW7A&amp;s" alt="Goutte Diamond Pendant" loading="lazy">
+      </div>
+      <p class="prod-meta">Pendant · 14k White Gold</p>
+      <p class="prod-name">Goutte Diamond Pendant</p>
+      <p class="prod-price"><strong>$310</strong> · Pear Diamond 0.4ct</p>
+    </a>
+
+    <a class="product-card" href="product-necklace-8.html" data-category="chain">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://www.abbottlyon.com/cdn/shop/files/OvalLinkChainNecklaceGold.jpg?crop=center&amp;height=1000&amp;v=1755776710&amp;width=1000" alt="Maillon Link Chain" loading="lazy">
+      </div>
+      <p class="prod-meta">Chain · 18k Gold</p>
+      <p class="prod-name">Maillon Link Chain</p>
+      <p class="prod-price"><strong>$380</strong> · Bold oval links</p>
+    </a>
+
+    <a class="product-card" href="product-necklace-9.html" data-category="layering">
+      <div class="prod-img">
+        <span class="prod-badge">Low stock</span>
+        <div class="prod-wishlist">♡</div>
+        <img src="https://i.etsystatic.com/7003748/r/il/457082/6371838699/il_fullxfull.6371838699_arod.jpg" alt="Étoile Star Charm" loading="lazy">
+      </div>
+      <p class="prod-meta">Charm · 14k Gold</p>
+      <p class="prod-name">Étoile Star Charm</p>
+      <p class="prod-price"><strong>$128</strong> · Diamond 0.1ct</p>
+    </a>
+
+  </div>
+</section>
+
+<div class="finder-float">
+  <button class="finder-float-btn" onclick="GG.open()">
+    <span class="gift-icon">🎁</span> Find the Perfect Gift
+  </button>
+</div>
+
+<div id="finder-placeholder"></div>
+<div id="footer-placeholder"></div>
+
+
+<script src="../js/components.js"></script>
+<script>
+  document.getElementById('nav-placeholder').innerHTML = renderNav('necklaces');
+  document.getElementById('finder-placeholder').innerHTML = renderFinderModal();
+  document.getElementById('footer-placeholder').innerHTML = renderFooter();
+
+  function filterProducts(cat, btn) {
+    document.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.product-card').forEach(card => {
+      card.style.display = (cat === 'all' || card.dataset.category === cat) ? 'block' : 'none';
+    });
+  }
+</script>
+<script src="../js/ginchy-widget.js"></script>
+</body>
+</html>

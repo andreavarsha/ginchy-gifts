@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Earrings — Lumière Jewels</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<style>
+@keyframes fadeUp { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
+.product-card { animation: fadeUp 0.5s ease both; }
+.product-card:nth-child(1){animation-delay:0.05s}.product-card:nth-child(2){animation-delay:0.1s}.product-card:nth-child(3){animation-delay:0.15s}
+.product-card:nth-child(4){animation-delay:0.2s}.product-card:nth-child(5){animation-delay:0.25s}.product-card:nth-child(6){animation-delay:0.3s}
+.product-card:nth-child(7){animation-delay:0.35s}.product-card:nth-child(8){animation-delay:0.4s}.product-card:nth-child(9){animation-delay:0.45s}
+</style>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<div class="page-hero">
+  <div class="page-hero-left">
+    <p class="page-eyebrow">Fine Jewelry · Lumière</p>
+    <h1 class="page-title">Earrings</h1>
+    <p class="page-subtitle">Studs, hoops, and statement drops. From everyday essentials to show-stopping pieces for special occasions.</p>
+  </div>
+  <span class="page-count">9 pieces</span>
+</div>
+
+<div class="filter-bar">
+  <div class="filter-pills">
+    <button class="pill active" onclick="filterProducts('all',this)">All</button>
+    <button class="pill" onclick="filterProducts('studs',this)">Studs</button>
+    <button class="pill" onclick="filterProducts('hoops',this)">Hoops</button>
+    <button class="pill" onclick="filterProducts('drops',this)">Drops</button>
+    <button class="pill" onclick="filterProducts('climbers',this)">Climbers</button>
+  </div>
+  <select class="sort-select">
+    <option>Sort: Featured</option>
+    <option>Price: Low to High</option>
+    <option>Price: High to Low</option>
+    <option>Newest</option>
+  </select>
+</div>
+
+<section class="grid-section">
+  <div class="products-grid" id="product-grid">
+
+    <a class="product-card" href="product-earring-1.html" data-category="drops">
+      <div class="prod-img">
+        <span class="prod-badge">Bestseller</span>
+        <div class="prod-wishlist">♡</div>
+        <img src="https://ivyandrose.com/cdn/shop/files/8c5befea446559606a23708e6cdc6b92_cd524d74-7cde-41e5-a8e1-dc8834937f04.jpg?v=1765583882" alt="Goutte Drop Earrings" loading="lazy">
+      </div>
+      <p class="prod-meta">Drops · 14k Yellow Gold</p>
+      <p class="prod-name">Goutte Drop Earrings</p>
+      <p class="prod-price"><strong>$158</strong> · Emerald + Diamond</p>
+    </a>
+
+    <a class="product-card" href="product-earring-2.html" data-category="studs">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://www.tilojewelry.com/cdn/shop/files/AI_707d6570-e73a-4777-90d0-cbcafd870038.png?v=1773178806&amp;width=1500" alt="Perle Freshwater Studs" loading="lazy">
+      </div>
+      <p class="prod-meta">Studs · 14k Gold</p>
+      <p class="prod-name">Perle Freshwater Studs</p>
+      <p class="prod-price"><strong>$95</strong> · Freshwater Pearl 7mm</p>
+    </a>
+
+    <a class="product-card" href="product-earring-3.html" data-category="hoops">
+      <div class="prod-img">
+        <span class="prod-badge new">New</span>
+        <div class="prod-wishlist">♡</div>
+        <img src="https://images.squarespace-cdn.com/content/v1/5e191ad80896682b6acb0abb/1641621805044-Y7ECBIJJDO2ZSKYAJ6B4/GoldEar_1_5.jpeg?format=1000w" alt="Arc Sculptural Hoops" loading="lazy">
+      </div>
+      <p class="prod-meta">Hoops · 18k Gold</p>
+      <p class="prod-name">Arc Sculptural Hoops</p>
+      <p class="prod-price"><strong>$178</strong> · 30mm open arc</p>
+    </a>
+
+    <a class="product-card" href="product-earring-4.html" data-category="studs">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://zoom.jewelryimages.net/edge/enhancery/images/edge/150-01540.jpg" alt="Diamant Stud Earrings" loading="lazy">
+      </div>
+      <p class="prod-meta">Studs · 18k White Gold</p>
+      <p class="prod-name">Diamant Stud Earrings</p>
+      <p class="prod-price"><strong>$245</strong> · Diamond 0.3ct each</p>
+    </a>
+
+    <a class="product-card" href="product-earring-5.html" data-category="drops">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://i.vimeocdn.com/video/1677420031-70bccb44570ec9faef6ff251c3ef19c8ba314b2dc9563d4b90e1c39db7e40ada-d?region=us" alt="Cascade Long Drops" loading="lazy">
+      </div>
+      <p class="prod-meta">Drops · 14k Rose Gold</p>
+      <p class="prod-name">Cascade Long Drops</p>
+      <p class="prod-price"><strong>$220</strong> · Ruby + Champagne Diamond</p>
+    </a>
+
+    <a class="product-card" href="product-earring-6.html" data-category="climbers">
+      <div class="prod-img">
+        <span class="prod-badge new">New</span>
+        <div class="prod-wishlist">♡</div>
+        <img src="https://cdn.shopify.com/s/files/1/0631/8568/2616/files/0_Pave_CC_81DiamondClimber_earrings_yg_hero_Comp_new_cbcbce63-7535-4596-8375-4de5d9f1c68b.png?v=1759427723" alt="Liane Ear Climbers" loading="lazy">
+      </div>
+      <p class="prod-meta">Climbers · 14k Gold</p>
+      <p class="prod-name">Liane Ear Climbers</p>
+      <p class="prod-price"><strong>$192</strong> · Diamond pavé</p>
+    </a>
+
+    <a class="product-card" href="product-earring-7.html" data-category="hoops">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://i.etsystatic.com/18023297/r/il/d626d3/6491653980/il_1080xN.6491653980_or14.jpg" alt="Cercle Thin Hoops" loading="lazy">
+      </div>
+      <p class="prod-meta">Hoops · 14k Gold</p>
+      <p class="prod-name">Cercle Thin Hoops</p>
+      <p class="prod-price"><strong>$115</strong> · 20mm thin hoops</p>
+    </a>
+
+    <a class="product-card" href="product-earring-8.html" data-category="drops">
+      <div class="prod-img">
+        <span class="prod-badge">Low stock</span>
+        <div class="prod-wishlist">♡</div>
+        <img src="https://us.marcobicego.com/cdn/shop/files/paradise-18k-yellow-gold-mixed-topaz-five-strand-chandelier-earrings-ob1765-mb-tp01-y-02-46331269677338_2048x.jpg?v=1725985793" alt="Lustre Chandelier Drops" loading="lazy">
+      </div>
+      <p class="prod-meta">Chandelier · 18k Gold</p>
+      <p class="prod-name">Lustre Chandelier Drops</p>
+      <p class="prod-price"><strong>$445</strong> · Blue Sapphire</p>
+    </a>
+
+    <a class="product-card" href="product-earring-9.html" data-category="studs">
+      <div class="prod-img">
+        <div class="prod-wishlist">♡</div>
+        <img src="https://i.etsystatic.com/5121484/r/il/024660/508693575/il_570xN.508693575_bx6a.jpg" alt="Opale Bezel Studs" loading="lazy">
+      </div>
+      <p class="prod-meta">Studs · 14k Yellow Gold</p>
+      <p class="prod-name">Opale Bezel Studs</p>
+      <p class="prod-price"><strong>$138</strong> · Australian Opal 6mm</p>
+    </a>
+
+  </div>
+</section>
+
+<div class="finder-float">
+  <button class="finder-float-btn" onclick="GG.open()">
+    <span class="gift-icon">🎁</span> Find the Perfect Gift
+  </button>
+</div>
+
+<div id="finder-placeholder"></div>
+<div id="footer-placeholder"></div>
+
+
+<script src="../js/components.js"></script>
+<script>
+  document.getElementById('nav-placeholder').innerHTML = renderNav('earrings');
+  document.getElementById('finder-placeholder').innerHTML = renderFinderModal();
+  document.getElementById('footer-placeholder').innerHTML = renderFooter();
+
+  function filterProducts(cat, btn) {
+    document.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.product-card').forEach(card => {
+      card.style.display = (cat === 'all' || card.dataset.category === cat) ? 'block' : 'none';
+    });
+  }
+</script>
+<script src="../js/ginchy-widget.js"></script>
+</body>
+</html>
